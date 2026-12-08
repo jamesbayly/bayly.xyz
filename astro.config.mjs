@@ -10,17 +10,26 @@ import { defineHastPlugin } from "satteri"
 const imageFigure = defineHastPlugin({
   name: "image-figure",
   element: {
-    filter: ["Image"],
+    filter: ["img"],
     visit(node, ctx) {
-      const caption = node.properties?.alt
-      if (!caption) return // no alt? leave the <img> as-is
+      const caption =
+        typeof node.properties?.alt === "string"
+          ? node.properties.alt.trim()
+          : ""
+      if (!caption) return
 
-      ctx.replaceNode(node, {
+      /** @type {import("hast").Element} */
+      const figure = {
         type: "element",
         tagName: "figure",
         properties: { className: ["essay-figure"] },
         children: [
-          node,
+          {
+            type: "element",
+            tagName: "img",
+            properties: node.properties,
+            children: [],
+          },
           {
             type: "element",
             tagName: "figcaption",
@@ -28,7 +37,15 @@ const imageFigure = defineHastPlugin({
             children: [{ type: "text", value: caption }],
           },
         ],
-      })
+      }
+
+      const parent = ctx.parent(node)
+      if (parent && parent.type === "element" && parent.tagName === "p") {
+        ctx.replaceNode(parent, figure)
+        return
+      }
+
+      ctx.replaceNode(node, figure)
     },
   },
 })
