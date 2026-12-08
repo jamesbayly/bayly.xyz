@@ -22,7 +22,7 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
-          node-version: 22.23.4
+          node-version: 24
           cache: npm
       - name: Build And Deploy
         id: builddeploy
