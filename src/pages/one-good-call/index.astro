@@ -1,0 +1,243 @@
+---
+import "@fontsource-variable/noto-sans"
+
+const requests = [
+  { label: "Around the house", copy: "Can you get the heat pump cleaned before visitors arrive on Friday? It needs to be an afternoon, and I’d like to keep it under $160." },
+  { label: "An afternoon out", copy: "Can you find a Thursday matinee with step-free access and somewhere nearby for lunch?" },
+  { label: "Getting the car sorted", copy: "Can you book the car in for a WoF somewhere I can walk home from?" },
+  { label: "A second opinion", copy: "I’ve had an unexpected text about a delivery. What’s the safest way to check it?" },
+]
+---
+
+<!doctype html>
+<html lang="en-NZ">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow, noarchive" />
+    <meta name="description" content="One Good Call is a proposed phone-first household concierge for New Zealand." />
+    <link rel="canonical" href="https://bayly.xyz/one-good-call/" />
+    <title>One Good Call | We’ll sort it.</title>
+  </head>
+  <body>
+    <a class="skip" href="#content">Skip to content</a>
+    <header class="wrap mast">
+      <a class="wordmark" href="#content">
+        <svg aria-hidden="true" width="40" height="40" viewBox="0 0 55 50" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round">
+          <g transform="rotate(-22 23 24)">
+            <path d="M38 17c17-6 19 15 1 13" />
+            <circle cx="23" cy="24" r="17" fill="#f2c574" />
+            <path d="M12 23c0-6 5-11 11-11" />
+          </g>
+        </svg>
+        <span>Household concierge</span>
+      </a>
+      <a href="#membership">Membership</a>
+    </header>
+
+    <main id="content" tabindex="-1">
+      <section class="hero wrap" aria-labelledby="headline">
+        <div>
+          <p class="eyebrow">A New Zealand pilot concept</p>
+          <h1 id="headline">One Good Call.<br /><span>We’ll sort it.</span></h1>
+          <p class="intro">Need a job done? Looking for a recommendation? Or just fancy a chat? Give us a ring. We’ll talk it through, and if there’s something to arrange, we’ll do the ringing round.</p>
+          <p>We’re developing a phone-first household concierge for New Zealand.</p>
+          <a class="button" href="#how">See how it works <span aria-hidden="true">↓</span></a>
+        </div>
+        <section class="requests" aria-labelledby="requests-title" data-requests>
+          <h2 id="requests-title">What would you hand us?</h2>
+          <div class="controls" data-controls hidden>
+            <button type="button" data-prev aria-label="Previous request" aria-controls="request-examples">←</button>
+            <button type="button" data-toggle aria-controls="request-examples">Pause rotation</button>
+            <button type="button" data-next aria-label="Next request" aria-controls="request-examples">→</button>
+          </div>
+          <div class="slides" id="request-examples" aria-live="off">
+            {requests.map(({ label, copy }, index) => (
+              <div class="request" data-request role="group" aria-label={`Example ${index + 1} of ${requests.length}`}>
+                <p class="eyebrow">{label}</p>
+                <blockquote>“{copy}”</blockquote>
+              </div>
+            ))}
+          </div>
+          <p class="small">Illustrative requests, not a list of services available at launch.</p>
+        </section>
+      </section>
+
+      <section class="band" id="how">
+        <div class="wrap two">
+          <div>
+            <p class="eyebrow">How it works</p>
+            <h2>You choose.<br />We sort it.</h2>
+            <p>Tell us what needs doing and what matters to you: when you’re free, where you can get to, and what you’re happy to spend. We find someone who fits, book it, then tell you who’s coming, when they’ll arrive and what it costs.</p>
+            <p>No quote to approve or list of options to go through unless you ask for one. If we can’t make it work within your limits, we’ll check with you before booking.</p>
+            <p>If the visit falls through, you don’t have to start ringing round again.</p>
+          </div>
+          <figure class="note">
+            <figcaption class="eyebrow">An example booking confirmation</figcaption>
+            <h3>Heat-pump clean booked</h3>
+            <dl>
+              <div><dt>When</dt><dd>Thursday, 2 pm</dd></div>
+              <div><dt>What’s included</dt><dd>Indoor unit and filters</dd></div>
+              <div><dt>Price</dt><dd>NZ$150 incl. GST, within your NZ$160 limit</dd></div>
+            </dl>
+            <p>You’ll pay the firm directly. We’ll ring on Friday to check the visit happened.</p>
+          </figure>
+        </div>
+      </section>
+
+      <section class="wrap section" id="membership">
+        <p class="eyebrow">Proposed pilot memberships</p>
+        <h2>Ring when you need us.<br />Or let us ring you.</h2>
+        <div class="plans">
+          <article class="plan">
+            <h3>Household</h3>
+            <p class="price">NZ$49 <span>per month</span></p>
+            <p>One number for everyone at home. Ask a question, get a recommendation or leave a booking with us. Includes three standard bookings per month, shared by the household.</p>
+          </article>
+          <article class="plan plus">
+            <h3>Household Plus</h3>
+            <p class="price">NZ$99 <span>per month</span></p>
+            <p>Everything in Household, plus a monthly call from <strong>your personal concierge</strong>, at a time that suits you. What’s coming up? What keeps getting put off? We’ll agree what you want us to take off your list and when you’ll hear back. If there’s nothing this month, that’s fine too.</p>
+          </article>
+        </div>
+        <p class="small">Proposed prices per household, including GST. You pay providers separately for their work. Just want to try it once? A standard one-off booking is proposed at NZ$35, no subscription needed.</p>
+      </section>
+
+      <section class="band">
+        <div class="wrap two">
+          <h2>Why we’re starting<br />One Good Call</h2>
+          <div>
+            <p>Finding a number is often the easy part. Getting a straight answer, making the booking and chasing it when plans change is what eats the afternoon. We’re building a service that stays with the job past the introduction.</p>
+            <p>AI can help gather prices and arrange routine bookings. A person checks the details before we book within the limits you gave us. If we ask to record a call to improve our service, you can say no and still speak to a person. We’ll never ask for a banking code.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="closing">
+        <div class="wrap section">
+          <h2>What’s one thing you’d hand us this week?</h2>
+          <p>If someone shared this page with you, tell them what you’d ring us about first.</p>
+        </div>
+      </section>
+    </main>
+    <footer class="wrap mast"><strong>One Good Call</strong><span>Pilot concept. Not yet taking bookings.</span></footer>
+  </body>
+</html>
+
+<style is:global>
+  html { color-scheme: light; }
+  body { --ink:#442740; --paper:#fff8f0; --honey:#f2c574; --muted:#62495d; --line:#cbb9c5; margin:0; background:var(--paper); color:var(--ink); font: 1.125rem/1.65 "Noto Sans Variable", Arial, sans-serif; }
+  *,*::before,*::after { box-sizing:border-box; }
+  [hidden] { display:none !important; }
+  a { color:inherit; text-underline-offset:.2em; }
+  :focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+  .skip { position:absolute; top:.5rem; left:.5rem; padding:.6rem 1rem; background:var(--paper); z-index:2; }
+  .skip:not(:focus) { clip-path:inset(50%); }
+  .wrap { width:min(70rem, calc(100% - 2rem)); margin-inline:auto; }
+  .mast { min-height:5rem; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:.6rem 1.5rem; padding-block:1rem; font-size:1rem; }
+  header.mast { border-bottom:1px solid var(--line); }
+  .wordmark { display:inline-flex; gap:.6rem; align-items:center; font-weight:700; text-decoration:none; }
+  .wordmark svg { flex:none; }
+  .hero,.two { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:clamp(1.5rem,5vw,4.5rem); align-items:start; }
+  .hero,.section,.band { padding-block:clamp(2.75rem,7vw,6.25rem); }
+  .hero { align-items:center; }
+  .band { background:#f5ebf1; }
+  h1,h2,h3,p,blockquote { margin:0; }
+  p+p { margin-top:1rem; }
+  h1 { font-size:clamp(2.55rem,6vw,5.25rem); line-height:1.08; letter-spacing:-.058em; margin-block:.5rem 1.6rem; }
+  h1 span { text-decoration:underline var(--honey) .1em; text-underline-offset:.14em; text-decoration-skip-ink:none; }
+  h2 { font-size:clamp(1.85rem,4.4vw,3.4rem); line-height:1.14; letter-spacing:-.04em; margin-bottom:1.15rem; }
+  h3 { font-size:1.4rem; line-height:1.28; }
+  .eyebrow { font-size:.88rem; letter-spacing:.075em; font-weight:700; text-transform:uppercase; margin-bottom:.7rem; }
+  .intro { font-weight:560; max-width:39ch; }
+  .button { display:inline-flex; gap:1.1rem; align-items:center; margin-top:1.4rem; padding:.65rem 1.2rem; border-radius:2rem; background:var(--ink); color:var(--paper); font-weight:700; text-decoration:none; }
+  .button:focus-visible { outline-color:var(--ink); }
+  .button:hover { text-decoration:underline; }
+  .requests { padding:clamp(1.1rem,3vw,2.2rem); background:var(--ink); color:var(--paper); border-radius:1.5rem; }
+  .requests h2 { font-size:clamp(1.65rem,3vw,2.3rem); }
+  .requests .eyebrow { color:var(--honey); }
+  .request { margin-top:1.15rem; }
+  .request blockquote { font-size:clamp(1.2rem,2.25vw,1.5rem); line-height:1.47; }
+  .requests .small { margin-top:1rem; }
+  .slides[data-ready] .request { grid-area:1 / 1; }
+  .slides[data-ready] { display:grid; }
+  .slides[data-ready] [aria-hidden="true"] { visibility:hidden; }
+  .controls { display:flex; flex-wrap:wrap; gap:.6rem; }
+  button { font:inherit; cursor:pointer; min-inline-size:44px; min-block-size:44px; padding:.3rem .75rem; border:1px solid var(--paper); color:var(--paper); background:transparent; border-radius:.55rem; }
+  button:hover { background:var(--paper); color:var(--ink); }
+  .small { font-size:1rem; }
+  .note,.plan { margin:0; padding:clamp(1.1rem,3vw,2rem); border:1px solid var(--line); border-radius:1.15rem; background:var(--paper); }
+  .note dl div { display:grid; grid-template-columns:1fr 1.5fr; gap:1rem; border-bottom:1px solid var(--line); padding:.55rem 0; }
+  .note dt { font-weight:700; }
+  .note dd { margin:0; }
+  .plans { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; margin:1.6rem 0 1rem; }
+  .plus { background:#f7e6cd; }
+  .price { font-size:clamp(2rem,4vw,3.35rem); font-weight:750; letter-spacing:-.04em; margin:.2rem 0 .6rem; }
+  .price span { font-size:1rem; font-weight:500; letter-spacing:normal; }
+  .closing { background:var(--ink); color:var(--paper); }
+  @media (max-width: 49rem) { .hero,.two { grid-template-columns:1fr; } }
+  @media (max-width: 38rem) { .plans { grid-template-columns:1fr; } }
+</style>
+
+<script>
+  const root = document.querySelector<HTMLElement>("[data-requests]")
+  const slides = root?.querySelector<HTMLElement>(".slides")
+  const controls = root?.querySelector<HTMLElement>("[data-controls]")
+  const prev = root?.querySelector<HTMLButtonElement>("[data-prev]")
+  const next = root?.querySelector<HTMLButtonElement>("[data-next]")
+  const toggle = root?.querySelector<HTMLButtonElement>("[data-toggle]")
+  if (root && slides && controls && prev && next && toggle) {
+    const items = Array.from(slides.querySelectorAll<HTMLElement>("[data-request]"))
+    const motion = matchMedia("(prefers-reduced-motion: reduce)")
+    let current = 0
+    let playing = !motion.matches
+    let timer: number | undefined
+    let hovering = false
+    let focused = false
+
+    function render() {
+      items.forEach((item, i) => item.setAttribute("aria-hidden", String(i !== current)))
+    }
+
+    function schedule() {
+      window.clearInterval(timer)
+      if (playing && !hovering && !focused && !document.hidden) {
+        timer = window.setInterval(() => {
+          current = (current + 1) % items.length
+          render()
+        }, 10000)
+      }
+    }
+
+    function setPlaying(value: boolean) {
+      playing = value
+      toggle!.textContent = playing ? "Pause rotation" : "Start rotation"
+      slides!.setAttribute("aria-live", playing ? "off" : "polite")
+      schedule()
+    }
+
+    function move(offset: number) {
+      setPlaying(false)
+      current = (current + offset + items.length) % items.length
+      render()
+    }
+
+    prev.addEventListener("click", () => move(-1))
+    next.addEventListener("click", () => move(1))
+    toggle.addEventListener("click", () => setPlaying(!playing))
+    root.addEventListener("pointerenter", () => { hovering = true; schedule() })
+    root.addEventListener("pointerleave", () => { hovering = false; schedule() })
+    root.addEventListener("focusin", () => { focused = true; schedule() })
+    root.addEventListener("focusout", (event) => {
+      if (event.relatedTarget instanceof Node && root.contains(event.relatedTarget)) return
+      focused = false
+      schedule()
+    })
+    document.addEventListener("visibilitychange", schedule)
+    motion.addEventListener("change", (event) => { if (event.matches) setPlaying(false) })
+    render()
+    slides.dataset.ready = ""
+    controls.hidden = false
+    setPlaying(playing)
+  }
+</script>
