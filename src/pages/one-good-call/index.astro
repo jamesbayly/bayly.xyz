@@ -53,11 +53,11 @@ const services = [
     <main id="content" tabindex="-1">
       <section class="hero wrap" aria-labelledby="headline">
         <div>
-          <p class="eyebrow">A New Zealand pilot concept</p>
+          <p class="eyebrow">Coming to New Zealand</p>
           <h1 id="headline">One Good Call.<br /><span>We’ll sort it.</span></h1>
           <p class="intro">Need a job done? Looking for a recommendation? Or just fancy a chat? Give us a call. We’ll talk it through, and if there’s something to arrange, we’ll make the calls for you.</p>
-          <p>We’re developing a phone-first household concierge for New Zealand.</p>
-          <a class="button" href="#how">See how it works <span aria-hidden="true">↓</span></a>
+          <p>You know those jobs that take three phone calls just to get started? Tell us what you need and what suits you. We’ll find the right person, make the booking and let you know what’s sorted. You can get on with your day.</p>
+          <div class="hero-actions"><a class="button" href="#waitlist">Join the waitlist</a><a href="#how">See how it works</a></div>
         </div>
       </section>
 
@@ -66,7 +66,7 @@ const services = [
           <div>
             <p class="eyebrow">Everyday requests</p>
             <h2 id="examples-title">What would you ask?</h2>
-            <p>Realistic examples of the things you could call about.</p>
+            <p>Some jobs are small. Others depend on the right person, the right time and the right price. Tell us what matters to you.</p>
           </div>
           <button type="button" data-pause hidden aria-pressed="false">Pause scrolling</button>
         </div>
@@ -102,7 +102,7 @@ const services = [
               <p class="eyebrow">One job, from call to confirmation</p>
               <h3>A heat-pump clean before Friday</h3>
               <p>“We’ve got visitors coming. Can you get someone here on Thursday afternoon? I’d like to keep it under NZ$160.”</p>
-              <p>We check that the price covers the indoor unit and filters, and that the technician can make Thursday. You don’t need to compare quotes or call the firm yourself.</p>
+              <p>We check that the price covers the indoor unit and filters, and that the technician can make Thursday. You don’t need to compare quotes or call the firm yourself. If Thursday costs more than you’re happy to spend, we’ll call you before committing. And if the technician doesn’t turn up, we’ll chase it rather than leave you to start again.</p>
             </div>
             <figure class="note">
               <figcaption class="eyebrow">Illustrative booking confirmation</figcaption>
@@ -121,7 +121,7 @@ const services = [
       <section class="wrap section" id="services" aria-labelledby="services-title">
         <p class="eyebrow">What you can ask us for</p>
         <h2 id="services-title">A little help with everyday life</h2>
-        <p class="how-intro">We’re starting with heat-pump cleans and WoF bookings. The list below shows where we’d like to take the service, not what’s available today.</p>
+        <p class="how-intro">Need to get the car booked in without losing a morning? Want somewhere nice for lunch that’s easy to get into? Tell us what would make it work for you. We plan to start with heat-pump cleans and WoF bookings, then add more ways to help.</p>
         <ul class="service-grid" role="list">
           {services.map(({ title, copy }) => <li class="plan"><h3>{title}</h3><p>{copy}</p></li>)}
         </ul>
@@ -134,12 +134,12 @@ const services = [
           <article class="plan">
             <h3>Household</h3>
             <p class="price">NZ$49 <span>per month</span></p>
-            <p>One number for everyone at home. Ask a question, get a recommendation or leave a booking with us. Includes three standard bookings per month, shared by the household.</p>
+            <p>One number for everyone at home. If you usually sort the car and someone else sorts the house, either of you can call. Ask a question, get a recommendation or leave a booking with us. You share three standard bookings a month.</p>
           </article>
           <article class="plan plus">
             <h3>Household Plus</h3>
             <p class="price">NZ$99 <span>per month</span></p>
-            <p>Everything in Household, plus a monthly call from <strong>your personal concierge</strong>, at a time that suits you. What’s coming up? What keeps getting put off? We’ll agree what you want us to take off your list and when you’ll hear back. If there’s nothing this month, that’s fine too.</p>
+            <p>Everything in Household, plus a monthly call from <strong>your personal concierge</strong>, at a time that suits you. What’s coming up? What keeps getting put off? We’ll agree what you want us to take off your list and when you’ll hear back. It might be getting the car booked before a trip or lining up a heat-pump clean before winter. If there’s nothing this month, that’s fine too.</p>
           </article>
         </div>
         <p class="small">Proposed prices per household, including GST. You pay providers separately for their work. Just want to try it once? A standard one-off booking is proposed at NZ$35, no subscription needed.</p>
@@ -147,10 +147,11 @@ const services = [
 
       <section class="band">
         <div class="wrap two">
-          <h2>Why we’re starting<br />One Good Call</h2>
+          <h2>A person to talk to. <br />The final say stays with you.</h2>
           <div>
-            <p>Finding a number is often the easy part. Getting a straight answer, making the booking and chasing it when plans change is what eats the afternoon. We’re building a service that stays with the job past the introduction.</p>
-            <p>AI can help gather prices and arrange routine bookings. A person checks the details before we book within the limits you gave us. If we ask to record a call to improve our service, you can say no and still speak to a person. We’ll never ask for a banking code.</p>
+            <p>You don’t need to download an app or fill out a long form to ask for help. Call and tell us what would make the day easier. If you already have a garage or a tradie you like, say so. We can start there.</p>
+            <p>Tell us your limits once. If we find a booking that fits, we’ll sort it. If the price, timing or job falls outside what you agreed, we’ll ask first. We can talk through alternatives if you want them.</p>
+            <p>We may use AI to help gather details, but a person checks the booking. You can say no to recording and still speak to someone. We’ll never ask for a banking code.</p>
           </div>
         </div>
       </section>
@@ -163,10 +164,16 @@ const services = [
         <details><summary>Can I use the service yet?</summary><p>Not yet. This page shows how the proposed pilot would work. We’re not taking bookings or payments.</p></details>
       </section>
 
-      <section class="closing">
+      <section class="closing" id="waitlist" aria-labelledby="waitlist-title">
         <div class="wrap section">
-          <h2>What’s one thing you’d hand us this week?</h2>
-          <p>If someone shared this page with you, tell them what you’d call us about first.</p>
+          <p class="eyebrow">Coming soon</p>
+          <h2 id="waitlist-title">What would you like to take off your list?</h2>
+          <p class="how-intro">If you can already think of something you’d hand us, join the waitlist to hear when One Good Call opens near you. You won’t need to choose a plan or pay anything to register interest.</p>
+          <details class="waitlist-demo">
+            <summary class="button">Join the waitlist</summary>
+            <p>This is a preview. The waitlist isn’t open yet, and no details have been collected.</p>
+          </details>
+          <p class="small waitlist-disclosure">Preview only. Sign-ups aren’t open yet.</p>
         </div>
       </section>
     </main>
@@ -205,6 +212,11 @@ const services = [
   .eyebrow { font-size:.88rem; letter-spacing:.075em; font-weight:700; text-transform:uppercase; margin-bottom:.7rem; }
   .intro { font-weight:560; max-width:39ch; }
   .button { display:inline-flex; gap:1.1rem; align-items:center; margin-top:1.4rem; padding:.65rem 1.2rem; border-radius:2rem; background:var(--ink); color:var(--paper); font-weight:700; text-decoration:none; }
+  .hero-actions { display:flex; align-items:baseline; gap:.6rem 1.4rem; flex-wrap:wrap; }
+  .waitlist-demo .button { background:var(--honey); color:var(--ink); cursor:pointer; }
+  .waitlist-demo .button:focus-visible { outline-color:var(--paper); }
+  .waitlist-demo p { margin-top:.8rem; }
+  .waitlist-disclosure { margin-top:.65rem; }
   .button:focus-visible { outline-color:var(--ink); }
   .button:hover { text-decoration:underline; }
   .hero { grid-template-columns:1fr; }
