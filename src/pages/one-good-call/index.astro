@@ -1,0 +1,287 @@
+---
+import "@fontsource-variable/noto-sans"
+
+const lanes = [
+  [
+    { label: "Home maintenance", copy: "Can you get the heat pump cleaned before Friday? I’m free in the afternoons and my limit is $160." },
+    { label: "An afternoon out", copy: "Find us a Thursday matinee with step-free access and somewhere nearby for lunch." },
+    { label: "Motoring", copy: "Can you book a WoF at a garage I can walk home from?" },
+  ],
+  [
+    { label: "A second opinion", copy: "I’ve had an unexpected delivery text. What’s the safest way to check it?" },
+    { label: "Planning ahead", copy: "Can you help me work out what needs doing around the house before winter?" },
+    { label: "Local recommendations", copy: "Where nearby could I get a zip replaced without buying a new jacket?" },
+  ],
+]
+const services = [
+  { title: "Home and garden", copy: "Find and arrange help with upkeep, from a heat-pump clean to gardening or a small repair." },
+  { title: "Car and getting around", copy: "Arrange a WoF or service at a garage that suits you, or look into transport options for an outing." },
+  { title: "Outings and everyday questions", copy: "Find a film, a lunch spot or a local service that suits your budget, timing or access needs." },
+  { title: "A second opinion", copy: "Talk through an unexpected message or invoice and find the right place to check it. If money or banking details have already gone, call your bank immediately." },
+  { title: "Planning ahead", copy: "With Household Plus, use your monthly call to work out what’s coming up and which jobs you’d like us to take on." },
+  { title: "A friendly chat", copy: "You don’t have to have a job in mind. You can call for a chat during staffed hours." },
+]
+---
+
+<!doctype html>
+<html lang="en-NZ">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow, noarchive" />
+    <meta name="description" content="One Good Call is a proposed phone-first household concierge for New Zealand." />
+    <link rel="canonical" href="https://bayly.xyz/one-good-call/" />
+    <title>One Good Call | We’ll sort it.</title>
+  </head>
+  <body>
+    <a class="skip" href="#content">Skip to content</a>
+    <header class="wrap mast">
+      <a class="wordmark" href="#content">
+        <svg class="brand-mark" aria-hidden="true" width="44" height="44" viewBox="0 0 48 48" fill="none">
+          <rect width="48" height="48" rx="13" fill="#442740" />
+          <path d="M33 20a10 10 0 1 0-10 11h2l5 4v-6" stroke="#fff8f0" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="m21 22 3 3 9-10" stroke="#f2c574" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+        <span class="lockup">
+          <strong>One Good Call<span class="brand-period">.</span></strong>
+          <span>Household concierge</span>
+        </span>
+      </a>
+      <a href="#membership">Membership</a>
+    </header>
+
+    <main id="content" tabindex="-1">
+      <section class="hero wrap" aria-labelledby="headline">
+        <div>
+          <p class="eyebrow">Coming to New Zealand</p>
+          <h1 id="headline">One Good Call.<br /><span>We’ll sort it.</span></h1>
+          <p class="intro">Need a job done? Looking for a recommendation? Or just fancy a chat? Give us a call. We’ll talk it through, and if there’s something to arrange, we’ll make the calls for you.</p>
+          <p>You know those jobs that take three phone calls just to get started? Tell us what you need and what suits you. We’ll find the right person, make the booking and let you know what’s sorted. You can get on with your day.</p>
+          <div class="hero-actions"><a class="button" href="#waitlist">Join the waitlist</a><a href="#how">See how it works</a></div>
+        </div>
+      </section>
+
+      <section class="examples" aria-labelledby="examples-title" data-examples>
+        <div class="wrap examples-header">
+          <div>
+            <p class="eyebrow">Everyday requests</p>
+            <h2 id="examples-title">What would you ask?</h2>
+            <p>Some jobs are small. Others depend on the right person, the right time and the right price. Tell us what matters to you.</p>
+          </div>
+          <button type="button" data-pause hidden aria-pressed="false">Pause scrolling</button>
+        </div>
+        <div class="example-graphic">
+          {lanes.map((lane) => (
+            <div class="lane">
+              <div class="track">
+                {[false, true].map((copy) => (
+                  <ul class:list={["card-set", { duplicate: copy }]} aria-hidden={copy ? "true" : undefined} role="list">
+                    {lane.map(({ label, copy: request }) => (
+                      <li class="example-card"><p class="eyebrow">{label}</p><blockquote>“{request}”</blockquote></li>
+                    ))}
+                  </ul>
+                ))}
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section class="band" id="how">
+        <div class="wrap">
+          <p class="eyebrow">How it works</p>
+          <h2>You choose. We sort it.</h2>
+          <p class="how-intro">One call to tell us what you need. We handle the calls, the booking and the follow-up. You stay in charge of the budget and the decisions that matter.</p>
+          <ol class="steps">
+            <li><span aria-hidden="true">01</span><h3>Tell us what would work</h3><p>Speak to a person. Tell us the job, your suburb, when you’re free and what you’re comfortable spending. Mention anything important, like step-free access or a provider you already trust. No app required.</p></li>
+            <li><span aria-hidden="true">02</span><h3>We check and book</h3><p>We contact suitable providers and check what’s included, the price and when they can come. If it fits what you agreed, we book it. We only give you a list of options if you ask. If we can’t meet your limits, we check with you first.</p></li>
+            <li><span aria-hidden="true">03</span><h3>Know what’s happening</h3><p>We tell you who’s coming, when and what it costs. You pay the provider directly for their work. If the visit changes or falls through, we help find a new time instead of handing the job back to you.</p></li>
+          </ol>
+          <div class="two worked-example">
+            <div>
+              <p class="eyebrow">One job, from call to confirmation</p>
+              <h3>A heat-pump clean before Friday</h3>
+              <p>“We’ve got visitors coming. Can you get someone here on Thursday afternoon? I’d like to keep it under NZ$160.”</p>
+              <p>We check that the price covers the indoor unit and filters, and that the technician can make Thursday. You don’t need to compare quotes or call the firm yourself. If Thursday costs more than you’re happy to spend, we’ll call you before committing. And if the technician doesn’t turn up, we’ll chase it rather than leave you to start again.</p>
+            </div>
+            <figure class="note">
+              <figcaption class="eyebrow">Illustrative booking confirmation</figcaption>
+              <h3>Heat-pump clean booked</h3>
+              <dl>
+                <div><dt>When</dt><dd>Thursday, 2 pm</dd></div>
+                <div><dt>What’s included</dt><dd>Indoor unit and filters</dd></div>
+                <div><dt>Price</dt><dd>NZ$150 incl. GST, within your NZ$160 limit</dd></div>
+              </dl>
+              <p>You’ll pay the firm directly. We’ll call on Friday to check the visit happened.</p>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="wrap section" id="services" aria-labelledby="services-title">
+        <p class="eyebrow">What you can ask us for</p>
+        <h2 id="services-title">A little help with everyday life</h2>
+        <p class="how-intro">Need to get the car booked in without losing a morning? Want somewhere nice for lunch that’s easy to get into? Tell us what would make it work for you. We plan to start with heat-pump cleans and WoF bookings, then add more ways to help.</p>
+        <ul class="service-grid" role="list">
+          {services.map(({ title, copy }) => <li class="plan"><h3>{title}</h3><p>{copy}</p></li>)}
+        </ul>
+      </section>
+
+      <section class="wrap section" id="membership">
+        <p class="eyebrow">Proposed pilot memberships</p>
+        <h2>Call when you need us.<br />Or let us call you.</h2>
+        <div class="plans">
+          <article class="plan">
+            <h3>Household</h3>
+            <p class="price">NZ$49 <span>per month</span></p>
+            <p>One number for everyone at home. If you usually sort the car and someone else sorts the house, either of you can call. Ask a question, get a recommendation or leave a booking with us. You share three standard bookings a month.</p>
+          </article>
+          <article class="plan plus">
+            <h3>Household Plus</h3>
+            <p class="price">NZ$99 <span>per month</span></p>
+            <p>Everything in Household, plus a monthly call from <strong>your personal concierge</strong>, at a time that suits you. What’s coming up? What keeps getting put off? We’ll agree what you want us to take off your list and when you’ll hear back. It might be getting the car booked before a trip or lining up a heat-pump clean before winter. If there’s nothing this month, that’s fine too.</p>
+          </article>
+        </div>
+        <p class="small">Proposed prices per household, including GST. You pay providers separately for their work. Just want to try it once? A standard one-off booking is proposed at NZ$35, no subscription needed.</p>
+      </section>
+
+      <section class="band">
+        <div class="wrap two">
+          <h2>A person to talk to. <br />The final say stays with you.</h2>
+          <div>
+            <p>You don’t need to download an app or fill out a long form to ask for help. Call and tell us what would make the day easier. If you already have a garage or a tradie you like, say so. We can start there.</p>
+            <p>Tell us your limits once. If we find a booking that fits, we’ll sort it. If the price, timing or job falls outside what you agreed, we’ll ask first. We can talk through alternatives if you want them.</p>
+            <p>We may use AI to help gather details, but a person checks the booking. You can say no to recording and still speak to someone. We’ll never ask for a banking code.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="wrap section questions" aria-labelledby="questions-title">
+        <p class="eyebrow">A few practical details</p>
+        <h2 id="questions-title">Before you call</h2>
+        <details><summary>What counts as a standard booking?</summary><p>One appointment for one service with one provider, including confirmation and follow-up. A quick question or recommendation doesn’t use a booking. For anything more involved, we’ll tell you what we can handle before we start.</p></details>
+        <details><summary>Do I have to pay for the job through you?</summary><p>No. Your membership or one-off booking fee pays for our help arranging the work. You pay the provider directly for the work itself.</p></details>
+        <details><summary>Can I use the service yet?</summary><p>Not yet. This page shows how the proposed pilot would work. We’re not taking bookings or payments.</p></details>
+      </section>
+
+      <section class="closing" id="waitlist" aria-labelledby="waitlist-title">
+        <div class="wrap section">
+          <p class="eyebrow">Coming soon</p>
+          <h2 id="waitlist-title">What would you like to take off your list?</h2>
+          <p class="how-intro">If you can already think of something you’d hand us, join the waitlist to hear when One Good Call opens near you. You won’t need to choose a plan or pay anything to register interest.</p>
+          <details class="waitlist-demo">
+            <summary class="button">Join the waitlist</summary>
+            <p>This is a preview. The waitlist isn’t open yet, and no details have been collected.</p>
+          </details>
+          <p class="small waitlist-disclosure">Preview only. Sign-ups aren’t open yet.</p>
+        </div>
+      </section>
+    </main>
+    <footer class="wrap mast"><strong>One Good Call</strong><span>Pilot concept. Not yet taking bookings.</span></footer>
+  </body>
+</html>
+
+<style is:global>
+  html { color-scheme: light; }
+  body { --ink:#442740; --paper:#fff8f0; --honey:#f2c574; --muted:#62495d; --line:#cbb9c5; margin:0; background:var(--paper); color:var(--ink); font: 1.125rem/1.65 "Noto Sans Variable", Arial, sans-serif; }
+  *,*::before,*::after { box-sizing:border-box; }
+  [hidden] { display:none !important; }
+  a { color:inherit; text-underline-offset:.2em; }
+  :focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+  .skip { position:absolute; top:.5rem; left:.5rem; padding:.6rem 1rem; background:var(--paper); z-index:2; }
+  .skip:not(:focus) { clip-path:inset(50%); }
+  .wrap { width:min(70rem, calc(100% - 2rem)); margin-inline:auto; }
+  .mast { min-height:5rem; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:.6rem 1.5rem; padding-block:1rem; font-size:1rem; }
+  header.mast { border-bottom:1px solid var(--line); }
+  .wordmark { display:inline-flex; gap:.6rem; align-items:center; font-weight:700; text-decoration:none; }
+  .brand-mark { flex:none; }
+  .lockup { display:grid; gap:.15rem; line-height:1.15; }
+  .lockup strong { font-size:1.35rem; font-weight:800; letter-spacing:-.045em; }
+  .lockup > span { font-size:.82rem; font-weight:550; color:var(--muted); }
+  .brand-period { color:#81571e; }
+  .hero,.two { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:clamp(1.5rem,5vw,4.5rem); align-items:start; }
+  .hero,.section,.band { padding-block:clamp(2.75rem,7vw,6.25rem); }
+  .hero { align-items:center; }
+  .band { background:#f5ebf1; }
+  h1,h2,h3,p,blockquote { margin:0; }
+  p+p { margin-top:1rem; }
+  h1 { font-size:clamp(2.55rem,6vw,5.25rem); line-height:1.08; letter-spacing:-.058em; margin-block:.5rem 1.6rem; }
+  h1 span { text-decoration:underline var(--honey) .1em; text-underline-offset:.14em; text-decoration-skip-ink:none; }
+  h2 { font-size:clamp(1.85rem,4.4vw,3.4rem); line-height:1.14; letter-spacing:-.04em; margin-bottom:1.15rem; }
+  h3 { font-size:1.4rem; line-height:1.28; }
+  .eyebrow { font-size:.88rem; letter-spacing:.075em; font-weight:700; text-transform:uppercase; margin-bottom:.7rem; }
+  .intro { font-weight:560; max-width:39ch; }
+  .button { display:inline-flex; gap:1.1rem; align-items:center; margin-top:1.4rem; padding:.65rem 1.2rem; border-radius:2rem; background:var(--ink); color:var(--paper); font-weight:700; text-decoration:none; }
+  .hero-actions { display:flex; align-items:baseline; gap:.6rem 1.4rem; flex-wrap:wrap; }
+  .waitlist-demo .button { background:var(--honey); color:var(--ink); cursor:pointer; }
+  .waitlist-demo .button:focus-visible { outline-color:var(--paper); }
+  .waitlist-demo p { margin-top:.8rem; }
+  .waitlist-disclosure { margin-top:.65rem; }
+  .button:focus-visible { outline-color:var(--ink); }
+  .button:hover { text-decoration:underline; }
+  .hero { grid-template-columns:1fr; }
+  .hero > div { max-width:48rem; }
+  .examples { padding-block:clamp(2.5rem,5vw,4.25rem); background:var(--ink); color:var(--paper); }
+  .examples-header { display:flex; align-items:end; justify-content:space-between; flex-wrap:wrap; gap:1rem; margin-bottom:1.5rem; }
+  .examples-header .eyebrow { color:var(--honey); }
+  .examples-header h2 { margin-bottom:.5rem; }
+  .example-graphic { display:grid; gap:.85rem; max-width:72rem; margin-inline:auto; }
+  .track { width:min(70rem,calc(100% - 2rem)); margin-inline:auto; }
+  .card-set, .service-grid { list-style:none; padding:0; margin:0; display:grid; gap:.85rem; grid-template-columns:repeat(3,minmax(0,1fr)); }
+  .duplicate { display:none; }
+  .example-card { padding:1rem 1.2rem; border-radius:.9rem; background:var(--paper); color:var(--ink); }
+  .lane:nth-child(2) .example-card { background:#f6e5cb; }
+  .examples button { font:inherit; min-height:44px; border:1px solid currentColor; border-radius:.55rem; background:transparent; color:inherit; padding:.35rem .75rem; cursor:pointer; }
+  .service-grid { margin-top:1.6rem; }
+  .service-grid h3 { margin-bottom:.45rem; }
+  @media (prefers-reduced-motion: no-preference) {
+    .examples[data-motion] .lane { overflow:hidden; }
+    .examples[data-motion] .track { display:flex; width:max-content; margin:0; animation:query-drift 75s linear infinite; }
+    .examples[data-motion] .lane:nth-child(2) .track { animation-duration:103s; animation-delay:-23s; }
+    .examples[data-motion] .card-set { display:flex; gap:.85rem; padding-right:.85rem; }
+    .examples[data-motion] .example-card { width:clamp(16rem,34vw,25rem); }
+    .examples[data-motion] .lane:hover .track { animation-play-state:paused; }
+  }
+  @keyframes query-drift { to { transform:translateX(-50%); } }
+  @media (max-width:49rem) { .card-set,.service-grid { grid-template-columns:1fr; } .card-set.duplicate { display:none; } }
+  .small { font-size:1rem; }
+  .note,.plan { margin:0; padding:clamp(1.1rem,3vw,2rem); border:1px solid var(--line); border-radius:1.15rem; background:var(--paper); }
+  .note dl div { display:grid; grid-template-columns:1fr 1.5fr; gap:1rem; border-bottom:1px solid var(--line); padding:.55rem 0; }
+  .note dt { font-weight:700; }
+  .note dd { margin:0; }
+  .plans { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; margin:1.6rem 0 1rem; }
+  .plus { background:#f7e6cd; }
+  .price { font-size:clamp(2rem,4vw,3.35rem); font-weight:750; letter-spacing:-.04em; margin:.2rem 0 .6rem; }
+  .price span { font-size:1rem; font-weight:500; letter-spacing:normal; }
+  .how-intro { max-width:63ch; }
+  .steps { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem; padding:0; margin:2rem 0; list-style:none; }
+  .steps li { padding:1.35rem; border-radius:.9rem; border:1px solid var(--line); background:var(--paper); }
+  .steps li > span { display:inline-block; background:var(--honey); border-radius:.4rem; padding:.15rem .45rem; margin-bottom:.8rem; font-weight:800; }
+  .steps h3, .worked-example h3 { margin-bottom:.55rem; }
+  .worked-example { padding-top:1.6rem; border-top:1px solid var(--line); }
+  .questions details { border-block-start:1px solid var(--line); padding-block:1rem; }
+  .questions details:last-child { border-bottom:1px solid var(--line); }
+  .questions summary { font-weight:700; cursor:pointer; }
+  .questions details p { max-width:66ch; padding-top:.55rem; }
+  .closing { background:var(--ink); color:var(--paper); }
+  @media (max-width: 49rem) { .hero,.two,.steps { grid-template-columns:1fr; } }
+  @media (max-width: 38rem) { .plans { grid-template-columns:1fr; } }
+</style>
+
+<script>
+  const examples = document.querySelector<HTMLElement>("[data-examples]")
+  const pause = examples?.querySelector<HTMLButtonElement>("[data-pause]")
+  if (examples && pause) {
+    const preference = matchMedia("(prefers-reduced-motion: reduce)")
+    let paused = false
+    const sync = () => {
+      examples.toggleAttribute("data-motion", !preference.matches && !paused)
+      pause.hidden = preference.matches
+      pause.setAttribute("aria-pressed", String(paused))
+      pause.textContent = paused ? "Resume scrolling" : "Pause scrolling"
+    }
+    pause.addEventListener("click", () => { paused = !paused; sync() })
+    preference.addEventListener("change", sync)
+    sync()
+  }
+</script>
