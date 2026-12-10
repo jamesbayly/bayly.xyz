@@ -1,11 +1,25 @@
 ---
 import "@fontsource-variable/noto-sans"
 
-const requests = [
-  { label: "Around the house", copy: "Can you get the heat pump cleaned before visitors arrive on Friday? It needs to be an afternoon, and I’d like to keep it under $160." },
-  { label: "An afternoon out", copy: "Can you find a Thursday matinee with step-free access and somewhere nearby for lunch?" },
-  { label: "Getting the car sorted", copy: "Can you book the car in for a WoF somewhere I can walk home from?" },
-  { label: "A second opinion", copy: "I’ve had an unexpected text about a delivery. What’s the safest way to check it?" },
+const lanes = [
+  [
+    { label: "Home maintenance", copy: "Can you get the heat pump cleaned before Friday? I’m free in the afternoons and my limit is $160." },
+    { label: "An afternoon out", copy: "Find us a Thursday matinee with step-free access and somewhere nearby for lunch." },
+    { label: "Motoring", copy: "Can you book a WoF at a garage I can walk home from?" },
+  ],
+  [
+    { label: "A second opinion", copy: "I’ve had an unexpected delivery text. What’s the safest way to check it?" },
+    { label: "Planning ahead", copy: "Can you help me work out what needs doing around the house before winter?" },
+    { label: "Local recommendations", copy: "Where nearby could I get a zip replaced without buying a new jacket?" },
+  ],
+]
+const services = [
+  { title: "Home and garden", copy: "Find and arrange help with upkeep, from a heat-pump clean to gardening or a small repair." },
+  { title: "Car and getting around", copy: "Arrange a WoF or service at a garage that suits you, or look into transport options for an outing." },
+  { title: "Outings and everyday questions", copy: "Find a film, a lunch spot or a local service that suits your budget, timing or access needs." },
+  { title: "A second opinion", copy: "Talk through an unexpected message or invoice and find the right place to check it. If money or banking details have already gone, call your bank immediately." },
+  { title: "Planning ahead", copy: "With Household Plus, use your monthly call to work out what’s coming up and which jobs you’d like us to take on." },
+  { title: "A friendly chat", copy: "You don’t have to have a job in mind. You can call for a chat during staffed hours." },
 ]
 ---
 
@@ -45,23 +59,32 @@ const requests = [
           <p>We’re developing a phone-first household concierge for New Zealand.</p>
           <a class="button" href="#how">See how it works <span aria-hidden="true">↓</span></a>
         </div>
-        <section class="requests" aria-labelledby="requests-title" data-requests>
-          <h2 id="requests-title">What would you hand us?</h2>
-          <div class="controls" data-controls hidden>
-            <button type="button" data-prev aria-label="Previous request" aria-controls="request-examples">←</button>
-            <button type="button" data-toggle aria-controls="request-examples">Pause rotation</button>
-            <button type="button" data-next aria-label="Next request" aria-controls="request-examples">→</button>
+      </section>
+
+      <section class="examples" aria-labelledby="examples-title" data-examples>
+        <div class="wrap examples-header">
+          <div>
+            <p class="eyebrow">Everyday requests</p>
+            <h2 id="examples-title">What would you ask?</h2>
+            <p>Realistic examples of the things you could call about.</p>
           </div>
-          <div class="slides" id="request-examples" aria-live="off">
-            {requests.map(({ label, copy }, index) => (
-              <div class="request" data-request role="group" aria-label={`Example ${index + 1} of ${requests.length}`}>
-                <p class="eyebrow">{label}</p>
-                <blockquote>“{copy}”</blockquote>
+          <button type="button" data-pause hidden aria-pressed="false">Pause scrolling</button>
+        </div>
+        <div class="example-graphic">
+          {lanes.map((lane) => (
+            <div class="lane">
+              <div class="track">
+                {[false, true].map((copy) => (
+                  <ul class:list={["card-set", { duplicate: copy }]} aria-hidden={copy ? "true" : undefined} role="list">
+                    {lane.map(({ label, copy: request }) => (
+                      <li class="example-card"><p class="eyebrow">{label}</p><blockquote>“{request}”</blockquote></li>
+                    ))}
+                  </ul>
+                ))}
               </div>
-            ))}
-          </div>
-          <p class="small">Illustrative requests, not a list of services available at launch.</p>
-        </section>
+            </div>
+          ))}
+        </div>
       </section>
 
       <section class="band" id="how">
@@ -93,6 +116,15 @@ const requests = [
             </figure>
           </div>
         </div>
+      </section>
+
+      <section class="wrap section" id="services" aria-labelledby="services-title">
+        <p class="eyebrow">What you can ask us for</p>
+        <h2 id="services-title">A little help with everyday life</h2>
+        <p class="how-intro">We’re starting with heat-pump cleans and WoF bookings. The list below shows where we’d like to take the service, not what’s available today.</p>
+        <ul class="service-grid" role="list">
+          {services.map(({ title, copy }) => <li class="plan"><h3>{title}</h3><p>{copy}</p></li>)}
+        </ul>
       </section>
 
       <section class="wrap section" id="membership">
@@ -175,18 +207,31 @@ const requests = [
   .button { display:inline-flex; gap:1.1rem; align-items:center; margin-top:1.4rem; padding:.65rem 1.2rem; border-radius:2rem; background:var(--ink); color:var(--paper); font-weight:700; text-decoration:none; }
   .button:focus-visible { outline-color:var(--ink); }
   .button:hover { text-decoration:underline; }
-  .requests { padding:clamp(1.1rem,3vw,2.2rem); background:var(--ink); color:var(--paper); border-radius:1.5rem; }
-  .requests h2 { font-size:clamp(1.65rem,3vw,2.3rem); }
-  .requests .eyebrow { color:var(--honey); }
-  .request { margin-top:1.15rem; }
-  .request blockquote { font-size:clamp(1.2rem,2.25vw,1.5rem); line-height:1.47; }
-  .requests .small { margin-top:1rem; }
-  .slides[data-ready] .request { grid-area:1 / 1; }
-  .slides[data-ready] { display:grid; }
-  .slides[data-ready] [aria-hidden="true"] { visibility:hidden; }
-  .controls { display:flex; flex-wrap:wrap; gap:.6rem; }
-  button { font:inherit; cursor:pointer; min-inline-size:44px; min-block-size:44px; padding:.3rem .75rem; border:1px solid var(--paper); color:var(--paper); background:transparent; border-radius:.55rem; }
-  button:hover { background:var(--paper); color:var(--ink); }
+  .hero { grid-template-columns:1fr; }
+  .hero > div { max-width:48rem; }
+  .examples { padding-block:clamp(2.5rem,5vw,4.25rem); background:var(--ink); color:var(--paper); }
+  .examples-header { display:flex; align-items:end; justify-content:space-between; flex-wrap:wrap; gap:1rem; margin-bottom:1.5rem; }
+  .examples-header .eyebrow { color:var(--honey); }
+  .examples-header h2 { margin-bottom:.5rem; }
+  .example-graphic { display:grid; gap:.85rem; max-width:72rem; margin-inline:auto; }
+  .track { width:min(70rem,calc(100% - 2rem)); margin-inline:auto; }
+  .card-set, .service-grid { list-style:none; padding:0; margin:0; display:grid; gap:.85rem; grid-template-columns:repeat(3,minmax(0,1fr)); }
+  .duplicate { display:none; }
+  .example-card { padding:1rem 1.2rem; border-radius:.9rem; background:var(--paper); color:var(--ink); }
+  .lane:nth-child(2) .example-card { background:#f6e5cb; }
+  .examples button { font:inherit; min-height:44px; border:1px solid currentColor; border-radius:.55rem; background:transparent; color:inherit; padding:.35rem .75rem; cursor:pointer; }
+  .service-grid { margin-top:1.6rem; }
+  .service-grid h3 { margin-bottom:.45rem; }
+  @media (prefers-reduced-motion: no-preference) {
+    .examples[data-motion] .lane { overflow:hidden; }
+    .examples[data-motion] .track { display:flex; width:max-content; margin:0; animation:query-drift 75s linear infinite; }
+    .examples[data-motion] .lane:nth-child(2) .track { animation-duration:103s; animation-delay:-23s; }
+    .examples[data-motion] .card-set { display:flex; gap:.85rem; padding-right:.85rem; }
+    .examples[data-motion] .example-card { width:clamp(16rem,34vw,25rem); }
+    .examples[data-motion] .lane:hover .track { animation-play-state:paused; }
+  }
+  @keyframes query-drift { to { transform:translateX(-50%); } }
+  @media (max-width:49rem) { .card-set,.service-grid { grid-template-columns:1fr; } .card-set.duplicate { display:none; } }
   .small { font-size:1rem; }
   .note,.plan { margin:0; padding:clamp(1.1rem,3vw,2rem); border:1px solid var(--line); border-radius:1.15rem; background:var(--paper); }
   .note dl div { display:grid; grid-template-columns:1fr 1.5fr; gap:1rem; border-bottom:1px solid var(--line); padding:.55rem 0; }
@@ -212,64 +257,19 @@ const requests = [
 </style>
 
 <script>
-  const root = document.querySelector<HTMLElement>("[data-requests]")
-  const slides = root?.querySelector<HTMLElement>(".slides")
-  const controls = root?.querySelector<HTMLElement>("[data-controls]")
-  const prev = root?.querySelector<HTMLButtonElement>("[data-prev]")
-  const next = root?.querySelector<HTMLButtonElement>("[data-next]")
-  const toggle = root?.querySelector<HTMLButtonElement>("[data-toggle]")
-  if (root && slides && controls && prev && next && toggle) {
-    const items = Array.from(slides.querySelectorAll<HTMLElement>("[data-request]"))
-    const motion = matchMedia("(prefers-reduced-motion: reduce)")
-    let current = 0
-    let playing = !motion.matches
-    let timer: number | undefined
-    let hovering = false
-    let focused = false
-
-    function render() {
-      items.forEach((item, i) => item.setAttribute("aria-hidden", String(i !== current)))
+  const examples = document.querySelector<HTMLElement>("[data-examples]")
+  const pause = examples?.querySelector<HTMLButtonElement>("[data-pause]")
+  if (examples && pause) {
+    const preference = matchMedia("(prefers-reduced-motion: reduce)")
+    let paused = false
+    const sync = () => {
+      examples.toggleAttribute("data-motion", !preference.matches && !paused)
+      pause.hidden = preference.matches
+      pause.setAttribute("aria-pressed", String(paused))
+      pause.textContent = paused ? "Resume scrolling" : "Pause scrolling"
     }
-
-    function schedule() {
-      window.clearInterval(timer)
-      if (playing && !hovering && !focused && !document.hidden) {
-        timer = window.setInterval(() => {
-          current = (current + 1) % items.length
-          render()
-        }, 10000)
-      }
-    }
-
-    function setPlaying(value: boolean) {
-      playing = value
-      toggle!.textContent = playing ? "Pause rotation" : "Start rotation"
-      slides!.setAttribute("aria-live", playing ? "off" : "polite")
-      schedule()
-    }
-
-    function move(offset: number) {
-      setPlaying(false)
-      current = (current + offset + items.length) % items.length
-      render()
-    }
-
-    prev.addEventListener("click", () => move(-1))
-    next.addEventListener("click", () => move(1))
-    toggle.addEventListener("click", () => setPlaying(!playing))
-    root.addEventListener("pointerenter", () => { hovering = true; schedule() })
-    root.addEventListener("pointerleave", () => { hovering = false; schedule() })
-    root.addEventListener("focusin", () => { focused = true; schedule() })
-    root.addEventListener("focusout", (event) => {
-      if (event.relatedTarget instanceof Node && root.contains(event.relatedTarget)) return
-      focused = false
-      schedule()
-    })
-    document.addEventListener("visibilitychange", schedule)
-    motion.addEventListener("change", (event) => { if (event.matches) setPlaying(false) })
-    render()
-    slides.dataset.ready = ""
-    controls.hidden = false
-    setPlaying(playing)
+    pause.addEventListener("click", () => { paused = !paused; sync() })
+    preference.addEventListener("change", sync)
+    sync()
   }
 </script>
