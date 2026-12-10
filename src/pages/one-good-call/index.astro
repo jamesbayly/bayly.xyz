@@ -23,14 +23,15 @@ const requests = [
     <a class="skip" href="#content">Skip to content</a>
     <header class="wrap mast">
       <a class="wordmark" href="#content">
-        <svg aria-hidden="true" width="40" height="40" viewBox="0 0 55 50" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round">
-          <g transform="rotate(-22 23 24)">
-            <path d="M38 17c17-6 19 15 1 13" />
-            <circle cx="23" cy="24" r="17" fill="#f2c574" />
-            <path d="M12 23c0-6 5-11 11-11" />
-          </g>
+        <svg class="brand-mark" aria-hidden="true" width="44" height="44" viewBox="0 0 48 48" fill="none">
+          <rect width="48" height="48" rx="13" fill="#442740" />
+          <path d="M33 20a10 10 0 1 0-10 11h2l5 4v-6" stroke="#fff8f0" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="m21 22 3 3 9-10" stroke="#f2c574" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
         </svg>
-        <span>Household concierge</span>
+        <span class="lockup">
+          <strong>One Good Call<span class="brand-period">.</span></strong>
+          <span>Household concierge</span>
+        </span>
       </a>
       <a href="#membership">Membership</a>
     </header>
@@ -40,7 +41,7 @@ const requests = [
         <div>
           <p class="eyebrow">A New Zealand pilot concept</p>
           <h1 id="headline">One Good Call.<br /><span>We’ll sort it.</span></h1>
-          <p class="intro">Need a job done? Looking for a recommendation? Or just fancy a chat? Give us a ring. We’ll talk it through, and if there’s something to arrange, we’ll do the ringing round.</p>
+          <p class="intro">Need a job done? Looking for a recommendation? Or just fancy a chat? Give us a call. We’ll talk it through, and if there’s something to arrange, we’ll make the calls for you.</p>
           <p>We’re developing a phone-first household concierge for New Zealand.</p>
           <a class="button" href="#how">See how it works <span aria-hidden="true">↓</span></a>
         </div>
@@ -64,30 +65,39 @@ const requests = [
       </section>
 
       <section class="band" id="how">
-        <div class="wrap two">
-          <div>
-            <p class="eyebrow">How it works</p>
-            <h2>You choose.<br />We sort it.</h2>
-            <p>Tell us what needs doing and what matters to you: when you’re free, where you can get to, and what you’re happy to spend. We find someone who fits, book it, then tell you who’s coming, when they’ll arrive and what it costs.</p>
-            <p>No quote to approve or list of options to go through unless you ask for one. If we can’t make it work within your limits, we’ll check with you before booking.</p>
-            <p>If the visit falls through, you don’t have to start ringing round again.</p>
+        <div class="wrap">
+          <p class="eyebrow">How it works</p>
+          <h2>You choose. We sort it.</h2>
+          <p class="how-intro">One call to tell us what you need. We handle the calls, the booking and the follow-up. You stay in charge of the budget and the decisions that matter.</p>
+          <ol class="steps">
+            <li><span aria-hidden="true">01</span><h3>Tell us what would work</h3><p>Speak to a person. Tell us the job, your suburb, when you’re free and what you’re comfortable spending. Mention anything important, like step-free access or a provider you already trust. No app required.</p></li>
+            <li><span aria-hidden="true">02</span><h3>We check and book</h3><p>We contact suitable providers and check what’s included, the price and when they can come. If it fits what you agreed, we book it. We only give you a list of options if you ask. If we can’t meet your limits, we check with you first.</p></li>
+            <li><span aria-hidden="true">03</span><h3>Know what’s happening</h3><p>We tell you who’s coming, when and what it costs. You pay the provider directly for their work. If the visit changes or falls through, we help find a new time instead of handing the job back to you.</p></li>
+          </ol>
+          <div class="two worked-example">
+            <div>
+              <p class="eyebrow">One job, from call to confirmation</p>
+              <h3>A heat-pump clean before Friday</h3>
+              <p>“We’ve got visitors coming. Can you get someone here on Thursday afternoon? I’d like to keep it under NZ$160.”</p>
+              <p>We check that the price covers the indoor unit and filters, and that the technician can make Thursday. You don’t need to compare quotes or call the firm yourself.</p>
+            </div>
+            <figure class="note">
+              <figcaption class="eyebrow">Illustrative booking confirmation</figcaption>
+              <h3>Heat-pump clean booked</h3>
+              <dl>
+                <div><dt>When</dt><dd>Thursday, 2 pm</dd></div>
+                <div><dt>What’s included</dt><dd>Indoor unit and filters</dd></div>
+                <div><dt>Price</dt><dd>NZ$150 incl. GST, within your NZ$160 limit</dd></div>
+              </dl>
+              <p>You’ll pay the firm directly. We’ll call on Friday to check the visit happened.</p>
+            </figure>
           </div>
-          <figure class="note">
-            <figcaption class="eyebrow">An example booking confirmation</figcaption>
-            <h3>Heat-pump clean booked</h3>
-            <dl>
-              <div><dt>When</dt><dd>Thursday, 2 pm</dd></div>
-              <div><dt>What’s included</dt><dd>Indoor unit and filters</dd></div>
-              <div><dt>Price</dt><dd>NZ$150 incl. GST, within your NZ$160 limit</dd></div>
-            </dl>
-            <p>You’ll pay the firm directly. We’ll ring on Friday to check the visit happened.</p>
-          </figure>
         </div>
       </section>
 
       <section class="wrap section" id="membership">
         <p class="eyebrow">Proposed pilot memberships</p>
-        <h2>Ring when you need us.<br />Or let us ring you.</h2>
+        <h2>Call when you need us.<br />Or let us call you.</h2>
         <div class="plans">
           <article class="plan">
             <h3>Household</h3>
@@ -113,10 +123,18 @@ const requests = [
         </div>
       </section>
 
+      <section class="wrap section questions" aria-labelledby="questions-title">
+        <p class="eyebrow">A few practical details</p>
+        <h2 id="questions-title">Before you call</h2>
+        <details><summary>What counts as a standard booking?</summary><p>One appointment for one service with one provider, including confirmation and follow-up. A quick question or recommendation doesn’t use a booking. For anything more involved, we’ll tell you what we can handle before we start.</p></details>
+        <details><summary>Do I have to pay for the job through you?</summary><p>No. Your membership or one-off booking fee pays for our help arranging the work. You pay the provider directly for the work itself.</p></details>
+        <details><summary>Can I use the service yet?</summary><p>Not yet. This page shows how the proposed pilot would work. We’re not taking bookings or payments.</p></details>
+      </section>
+
       <section class="closing">
         <div class="wrap section">
           <h2>What’s one thing you’d hand us this week?</h2>
-          <p>If someone shared this page with you, tell them what you’d ring us about first.</p>
+          <p>If someone shared this page with you, tell them what you’d call us about first.</p>
         </div>
       </section>
     </main>
@@ -137,7 +155,11 @@ const requests = [
   .mast { min-height:5rem; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:.6rem 1.5rem; padding-block:1rem; font-size:1rem; }
   header.mast { border-bottom:1px solid var(--line); }
   .wordmark { display:inline-flex; gap:.6rem; align-items:center; font-weight:700; text-decoration:none; }
-  .wordmark svg { flex:none; }
+  .brand-mark { flex:none; }
+  .lockup { display:grid; gap:.15rem; line-height:1.15; }
+  .lockup strong { font-size:1.35rem; font-weight:800; letter-spacing:-.045em; }
+  .lockup > span { font-size:.82rem; font-weight:550; color:var(--muted); }
+  .brand-period { color:#81571e; }
   .hero,.two { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:clamp(1.5rem,5vw,4.5rem); align-items:start; }
   .hero,.section,.band { padding-block:clamp(2.75rem,7vw,6.25rem); }
   .hero { align-items:center; }
@@ -174,8 +196,18 @@ const requests = [
   .plus { background:#f7e6cd; }
   .price { font-size:clamp(2rem,4vw,3.35rem); font-weight:750; letter-spacing:-.04em; margin:.2rem 0 .6rem; }
   .price span { font-size:1rem; font-weight:500; letter-spacing:normal; }
+  .how-intro { max-width:63ch; }
+  .steps { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem; padding:0; margin:2rem 0; list-style:none; }
+  .steps li { padding:1.35rem; border-radius:.9rem; border:1px solid var(--line); background:var(--paper); }
+  .steps li > span { display:inline-block; background:var(--honey); border-radius:.4rem; padding:.15rem .45rem; margin-bottom:.8rem; font-weight:800; }
+  .steps h3, .worked-example h3 { margin-bottom:.55rem; }
+  .worked-example { padding-top:1.6rem; border-top:1px solid var(--line); }
+  .questions details { border-block-start:1px solid var(--line); padding-block:1rem; }
+  .questions details:last-child { border-bottom:1px solid var(--line); }
+  .questions summary { font-weight:700; cursor:pointer; }
+  .questions details p { max-width:66ch; padding-top:.55rem; }
   .closing { background:var(--ink); color:var(--paper); }
-  @media (max-width: 49rem) { .hero,.two { grid-template-columns:1fr; } }
+  @media (max-width: 49rem) { .hero,.two,.steps { grid-template-columns:1fr; } }
   @media (max-width: 38rem) { .plans { grid-template-columns:1fr; } }
 </style>
 
