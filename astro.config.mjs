@@ -60,7 +60,7 @@ export default defineConfig({
   integrations: [
     react(),
     sitemap({
-      filter: (page) => page !== "https://bayly.xyz/ai-change-assurance/",
+      filter: (page) => !["/ai-change-assurance", "/one-good-call"].includes(new URL(page).pathname.replace(/\/$/, "")),
     }),
   ],
   markdown: {
