@@ -2,14 +2,20 @@
 import "@fontsource-variable/noto-sans"
 
 const examples = [
-  { label: "First bookings", copy: "Can you get the heat pump cleaned before Friday?" },
-  { label: "Everyday questions", copy: "What’s on at the pictures on Thursday afternoon?" },
-  { label: "First bookings", copy: "Can you book a WoF somewhere I can walk home from?" },
-  { label: "A second opinion", copy: "I’ve had a delivery text I wasn’t expecting. Where can I check it?" },
-  { label: "Planning ahead", copy: "Can we talk through what needs doing before winter?" },
-  { label: "An idea for later", copy: "Could you line up someone to tidy the garden before visitors come?" },
+  { label: "Heat-pump clean", copy: "Can you get the heat pump cleaned before Friday, but not during my bridge game?" },
+  { label: "Outings", copy: "What’s on at the pictures on Thursday afternoon? I’d like somewhere with a hearing loop." },
+  { label: "WoF inspection", copy: "Can you book a WoF at a garage I can walk home from without going up the hill?" },
+  { label: "Scam check", copy: "I got a parcel text asking for $2. I am expecting a parcel. Can you check it without opening the link?" },
+  { label: "Planning ahead", copy: "Can we work out what needs doing before winter? I can only tackle one job this month." },
+  { label: "Garden help · future idea", copy: "Can you find someone to tidy up before visitors come? The lemon tree stays." },
+  { label: "Heat-pump clean", copy: "Can you book both heat pumps in one visit so I only have to be home once?" },
+  { label: "Scam check", copy: "Someone called from ‘the bank’ while I was out. Can you help me check without calling their number back?" },
+  { label: "Recommendations", copy: "Where could six of us go for lunch where we won’t have to shout across the table?" },
+  { label: "WoF inspection", copy: "Can you get me a WoF while I wait? I need to be back for school pickup." },
+  { label: "Transport · future idea", copy: "Can you find a ride to my appointment with room for my folding walker?" },
+  { label: "A chat", copy: "Fancy a chat while I wait for my daughter to call? I’ve got about ten minutes." },
 ]
-const lanes = [examples.slice(0, 3), examples.slice(3)]
+const lanes = [examples.filter((_, i) => i % 2 === 0), examples.filter((_, i) => i % 2 === 1)]
 ---
 
 <!doctype html>
@@ -18,7 +24,7 @@ const lanes = [examples.slice(0, 3), examples.slice(3)]
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="robots" content="noindex, nofollow, noarchive" />
-    <meta name="description" content="One call to get an everyday job booked and followed up. One Good Call is planning a local New Zealand pilot." />
+    <meta name="description" content="A New Zealand concierge service by phone. Get jobs sorted with vetted providers, ask for a recommendation or get help checking a suspected scam." />
     <link rel="canonical" href="https://bayly.xyz/one-good-call/" />
     <title>One Good Call | We’ll sort it.</title>
   </head>
@@ -45,7 +51,7 @@ const lanes = [examples.slice(0, 3), examples.slice(3)]
           <p class="eyebrow">A local NZ pilot is in the works</p>
           <h1 id="headline">One Good Call.<br /><span>We’ll sort it.</span></h1>
           <p class="intro">Need a job done? Looking for a recommendation? Or just fancy a chat?</p>
-          <p>Give us a call. We’ll find someone, book the job and tell you when to expect them. If no one turns up, we’ll chase it up.</p>
+          <p>We’re a New Zealand concierge service that keeps things simple. Call us about whatever’s on your list and we’ll sort it.</p>
           <div class="hero-price">
             <p><strong>NZ$49 a month for your household</strong></p>
             <p>We arrange up to three standard bookings a month. You pay the provider for the work.</p>
@@ -54,7 +60,6 @@ const lanes = [examples.slice(0, 3), examples.slice(3)]
             <a class="button" href="#waitlist">Join the waitlist</a>
             <a href="#how">See how it works</a>
           </div>
-          <p class="small pilot-note">Proposed pilot price. First area to be announced.</p>
         </div>
 
         <figure class="booking-note">
@@ -80,8 +85,8 @@ const lanes = [examples.slice(0, 3), examples.slice(3)]
           <p class="eyebrow">How it works</p>
           <h2 id="how-title">You choose. We sort it.</h2>
           <ol class="steps" role="list">
-            <li><span aria-hidden="true">1</span><h3>Tell us what you need</h3><p>Call and tell us what needs doing and when suits. If you already have a garage or tradie you like, we can start there.</p></li>
-            <li><span aria-hidden="true">2</span><h3>We make the calls</h3><p>We check who can do it, what’s included and what it costs. If it fits what we’ve agreed, we make the booking. No list of quotes unless you ask.</p></li>
+            <li><span aria-hidden="true">1</span><h3>Tell us what you need</h3><p>Call and tell us what needs doing and any constraints on the job, like when you’re free or whether someone needs to call before they arrive. If you already have a garage or tradie you like, we can start there.</p></li>
+            <li><span aria-hidden="true">2</span><h3>We make the calls</h3><p>We start with our list of trusted providers we’ve already vetted. We check who can do a good job, when they’re free and what it’ll cost. If it fits what we agreed, we book it. No list of quotes unless you ask.</p></li>
             <li><span aria-hidden="true">3</span><h3>We tell you it’s sorted</h3><p>You’ll know who’s coming, when and what you’ll pay. If the visit falls through, we’ll contact the provider and help arrange a new time.</p></li>
           </ol>
         </div>
@@ -96,13 +101,34 @@ const lanes = [examples.slice(0, 3), examples.slice(3)]
             <p>We plan to start with <strong>heat-pump cleans</strong> and <strong>Warrant of Fitness (WoF) inspections</strong>. Need an afternoon appointment or a garage you can walk home from? Tell us. We’ll do the legwork.</p>
           </article>
           <article>
-            <h3>You can also call to ask</h3>
-            <p>We plan to help with everyday recommendations, like finding a matinee with step-free access, or where to check an unexpected text. And you don’t need a job in mind to call for a chat.</p>
+            <h3>Scam checks and everyday questions</h3>
+            <p>Got a message or call that feels off? Members can call us any time for <a href="#scam-checks">unlimited scam checks</a>. You can also ask for a recommendation, like a matinee with step-free access, or just call for a chat.</p>
           </article>
           <article>
             <h3>What we’d like to add</h3>
             <p>More home and garden jobs, car servicing and help arranging transport. We’ll add bookings as we find reliable providers locally.</p>
           </article>
+        </div>
+      </section>
+
+      <section class="band" id="scam-checks" aria-labelledby="scam-title">
+        <div class="wrap scam-layout">
+          <div>
+            <p class="eyebrow">Unlimited scam checks with membership</p>
+            <h2 id="scam-title">Not sure it’s genuine? Call us before you act.</h2>
+            <p>An unexpected text from your bank, a parcel fee or someone on the phone asking for money? Call us any time. Our team will check what you received, tell you whether it looks genuine or suspicious, and help you decide what to do next.</p>
+            <p>Scam checks don’t count towards your booking allowance.</p>
+          </div>
+          <aside class="scam-note" aria-labelledby="scam-note-title">
+            <h3 id="scam-note-title">
+              <svg aria-hidden="true" width="30" height="32" viewBox="0 0 30 32" fill="none">
+                <path d="M15 2 27 7v8c0 7-5 12-12 15C8 27 3 22 3 15V7L15 2Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
+                <path d="m9 16 4 4 8-9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              When in doubt, stop and call
+            </h3>
+            <p>Don’t click a link, reply or pay while you’re unsure. Never share your password, PIN or one-time security code, even with us.</p>
+          </aside>
         </div>
       </section>
 
@@ -144,13 +170,13 @@ const lanes = [examples.slice(0, 3), examples.slice(3)]
       </section>
 
       <section class="wrap section" id="membership" aria-labelledby="membership-title">
-        <p class="eyebrow">Proposed pilot prices</p>
+        <p class="eyebrow">Monthly membership</p>
         <h2 id="membership-title">One membership for everyone at home</h2>
         <div class="plans">
           <article class="plan">
             <h3>Household</h3>
             <p class="price">NZ$49 <span>per month</span></p>
-            <p><strong>You call us.</strong> Anyone in your household can ask a question, get a recommendation or leave a job with us. You share three included standard bookings a month.</p>
+            <p><strong>You call us.</strong> Anyone in your household can ask a question, get a recommendation or leave a job with us. You share three included standard bookings a month and get unlimited scam checks.</p>
           </article>
           <article class="plan plus">
             <h3>Household Plus</h3>
@@ -173,7 +199,7 @@ const lanes = [examples.slice(0, 3), examples.slice(3)]
           </div>
           <div>
             <p>Tell us how you’d like to hear back: by phone, text or email. A person checks the details before we book.</p>
-            <p>Before we open, we’ll introduce the person leading the pilot and share our phone number and opening hours. <strong>We’ll never ask for a banking code.</strong></p>
+            <p>Before we open, we’ll introduce the person leading the pilot and share how to reach us. <strong>We’ll never ask for a banking code.</strong></p>
           </div>
         </div>
       </section>
@@ -198,7 +224,7 @@ const lanes = [examples.slice(0, 3), examples.slice(3)]
         </details>
         <details>
           <summary>Do you use AI or record calls?</summary>
-          <p>We may use AI to help gather details. If we ask to record and review a call to improve our service, you can say no and still speak to a person.</p>
+          <p>Yes, both. We record calls for training and to check we’ve understood your request correctly. We use AI to help double-check details. A person is still responsible for your request.</p>
         </details>
         <details>
           <summary>Can I book something now?</summary>
@@ -252,7 +278,7 @@ const lanes = [examples.slice(0, 3), examples.slice(3)]
   .small { font-size:1rem; }
   .hero { display:grid; grid-template-columns:minmax(0,1.17fr) minmax(0,1fr); align-items:center; gap:clamp(2rem,6vw,5.5rem); padding-block:clamp(2rem,4.7vw,4.75rem); }
   .hero-copy { max-width:35rem; }
-  .hero-copy > .eyebrow,.pilot-note { color:var(--muted); }
+  .hero-copy > .eyebrow { color:var(--muted); }
   .intro { font-weight:700; }
   .hero-price { margin-top:1.1rem; padding-top:.85rem; border-top:1px solid var(--line); }
   .hero-price strong { font-size:1.2rem; line-height:1.3; }
@@ -262,7 +288,6 @@ const lanes = [examples.slice(0, 3), examples.slice(3)]
   .button { display:inline-flex; align-items:center; min-height:48px; padding:.55rem 1.1rem; border-radius:2rem; background:var(--ink); color:var(--paper); font-weight:700; text-decoration:none; }
   .button:focus-visible { outline-color:var(--ink); }
   .button:hover { text-decoration:underline; }
-  .pilot-note { margin-top:.35rem; }
   .booking-note { position:relative; margin:0 .4rem .5rem 0; padding:clamp(1.3rem,3vw,2.65rem); border:1px solid var(--line); border-radius:.25rem .25rem .8rem .25rem; box-shadow:.4rem .45rem 0 var(--honey); background:#fffdf6; }
   .booking-note::before { content:""; position:absolute; top:-.65rem; left:calc(50% - 2.35rem); width:4.7rem; height:1.25rem; border-inline:2px dotted var(--paper); background:#f5d594; transform:rotate(-4deg); }
   .booking-note figcaption { display:flex; align-items:center; justify-content:space-between; gap:.65rem; color:var(--muted); font-size:1rem; font-weight:660; }
@@ -284,6 +309,11 @@ const lanes = [examples.slice(0, 3), examples.slice(3)]
   .service-grid { margin-top:1.5rem; }
   .service-grid article { padding-top:.85rem; border-top:.2rem solid var(--honey); }
 
+  .scam-layout { display:grid; grid-template-columns:minmax(0,1.45fr) minmax(0,1fr); align-items:center; gap:clamp(1.4rem,5vw,4rem); }
+  .scam-note { padding:clamp(1.15rem,3vw,2rem); background:#fffdf6; border:1px solid var(--line); border-top:.3rem solid var(--honey); border-radius:.85rem; }
+  .scam-note h3 { display:flex; align-items:center; gap:.65rem; margin-bottom:.7rem; }
+  .scam-note svg { flex:none; }
+
   .examples { padding-block:clamp(2.4rem,5vw,4rem); background:var(--ink); color:var(--paper); }
   .examples-header { display:flex; align-items:end; justify-content:space-between; flex-wrap:wrap; gap:1rem; margin-bottom:1.25rem; }
   .examples-header h2 { margin-bottom:.4rem; }
@@ -300,8 +330,8 @@ const lanes = [examples.slice(0, 3), examples.slice(3)]
   @media (min-width:49.001rem) and (prefers-reduced-motion:no-preference) {
     .examples[data-ready] button.motion-toggle { display:inline-block; }
     .examples[data-ready] .lane { overflow:hidden; }
-    .examples[data-ready] .track { display:flex; width:max-content; margin:0; animation:query-drift 75s linear infinite; }
-    .examples[data-ready] .lane:nth-child(2) .track { animation-duration:103s; animation-delay:-23s; }
+    .examples[data-ready] .track { display:flex; width:max-content; margin:0; animation:query-drift 100s linear infinite; }
+    .examples[data-ready] .lane:nth-child(2) .track { animation-duration:134s; animation-delay:-29s; }
     .examples[data-ready] .card-set { display:flex; gap:.75rem; padding-right:.75rem; }
     .examples[data-ready] .example-card { width:clamp(19rem,32vw,24rem); }
     .examples[data-paused] .track,.examples .lane:hover .track { animation-play-state:paused; }
@@ -329,7 +359,7 @@ const lanes = [examples.slice(0, 3), examples.slice(3)]
   .waitlist-demo p,.waitlist-disclosure { margin-top:.65rem; }
 
   @media (max-width:49rem) {
-    .hero,.people,.steps,.service-grid { grid-template-columns:1fr; }
+    .hero,.people,.steps,.service-grid,.scam-layout { grid-template-columns:1fr; }
     .hero { gap:2.25rem; }
     .booking-note { max-width:32rem; }
     .example-ticker { display:none; }
