@@ -8,67 +8,53 @@ tag:
   - Jordan
 ---
 
-My favourite bit of Roman town planning in Jerash is the front gate. You walk through it, carry on for another 460 metres and arrive at the front gate.
+My favourite bit of Roman town planning in Jerash is the front gate. You walk through it, carry on for another 460 metres and arrive at another front gate.
 
-The first one is Hadrian's Arch, an absolute colossus of a thing built by the citizens of Gerasa, as Jerash was then known, to welcome the emperor in the winter of AD 129–130. It was intended to become the entrance to a grand new southern quarter of the city, on the road to what is now Amman.
+The first one is Hadrian's Arch, an absolute colossus of a thing built specifically to welcome the emperor in AD 129–130. It was intended to become the entrance to a grand new southern quarter of the city, on the road to what is now Amman.
 
 Hadrian came and went. The city grew in the other direction.
 
 <!-- Photo: Hadrian's Arch, with space around it. -->
 
-There was a lot of money to be made in northern Jordan by being in the way. Egyptian grain, Yemeni frankincense, pearls from the Red Sea and spices from India all travelled along the King's Highway. By the time Hadrian turned up, his predecessor Trajan had paved much of the old trade route and given it a new name. His own.
+There was a lot of money to be made in northern Jordan by being on the King's Highway to Rome. Egyptian grain, Yemeni frankincense, pearls from the Red Sea, and spices from India all travelled though here.
 
-I love the arrogance of the Romans. Here on the eastern fringes of their empire they'd taken a ruler to a Jordanian valley, driven an 800-metre avenue straight through it and lined the thing with hundreds of columns. On the grander stretches even the tops of the columns had been painstakingly carved into great bunches of acanthus leaves.
-
-Imagine the size of the rates bill.
+I love the arrogance of the Romans. Here on the eastern fringes of their empire they'd taken a ruler to a Jordanian valley, driven an 800-metre avenue straight through it and lined the thing with hundreds of columns. When their straight street failed to line up cleanly with the Temple of Zeus, they simply built an enormous oval plaza to hide the mistake.
 
 <!-- Photo: Looking along the Cardo in Jerash. -->
 
-What interested me most about Jerash, though, was what somebody subsequently decided to do with all this expensive stone.
+This was done on an industrial scale, by the sixth century, part of the old Sanctuary of Artemis had become a water-powered mechanical sawmill. Among the remains were two limestone column drums, one 1.51 metres long and the other 1.67, with four beautifully straight, parallel saw cuts in them.
 
-By the sixth century, part of the old Sanctuary of Artemis had become a water-powered sawmill. Among the remains were two limestone drums from columns, one 1.51 metres long and the other 1.67, with four beautifully straight, parallel saw cuts in them.
-
-The machinery has long since disappeared. In one reconstruction a waterwheel turns a crank, a connecting rod drives a frame backwards and forwards, and four blades work their way through the limestone at once. Wet sand does the cutting.
-
-Fifteen hundred years ago, in a disused pagan sanctuary, the Byzantines were industrialising the business of slicing up the Roman Empire.
+The machinery has long since disappeared. In one reconstruction a waterwheel turns a crank, a connecting rod drives a frame backwards and forwards, and four blades work their way through the limestone at once. Wet sand does the cutting. The industriousness of ancient cultures.
 
 <!-- Photo: The Sanctuary of Artemis or a detail of the stonework. -->
 
-In AD 749 the Jordan Valley exercised a fairly comprehensive tectonic veto. An earthquake brought much of Jerash down. Parts of the city were rebuilt, but never on the old scale. Much of modern Jerash grew up across the wadi. On this side, at least, the archaeologists could dig up a Roman road without having to close a Jordanian one.
+In AD 749 a tectonic veto put an end to this side of Jerash. Parts of the city were rebuilt, but never on the old scale.
 
-Down the road in Amman, they weren't so lucky.
+Life moved to Amman, but I guess its always been there too.
 
-In 1974, road crews building the highway out to Zarqa cut straight into Ain Ghazal, a settlement dating back to the days before the locals made pottery. Amman can't even put in a motorway without digging up a 9,000-year-old neighbourhood.
+In 1974, road crews building the highway dug up a settlement dating back to the days before the humans made pottery. Dozens of lime-plaster human statues—some with two heads - their wide eyes outlined in bitumen. Amman can't even put in a motorway without digging up a 9,000-year-old neighbourhood.
 
 <!-- Photo: Amman's hillsides from the Citadel. -->
 
-On the Citadel hill above downtown Amman stood Rabbath-Ammon, capital of the Ammonites. The Greeks called the city Philadelphia, a name the Romans kept. Like Rome, Amman likes to describe itself as a city of seven hills. Looking out over the capital today, you'd be forgiven for thinking whoever counted them got to seven and stopped for a rest.
+On the Citadel hill above downtown Amman stood Rabbath-Ammon, capital of the Ammonites. The Greeks called the city Philadelphia, a name the Romans kept. Like Rome, Amman likes to describe itself as a city of seven hills. Looking out over the capital today, you'd be forgiven for thinking whoever counted them could only count to seven.
 
-It's a bloody odd place to build a city. The Romans made excellent use of one of the hills by cutting a theatre into it. For the rather more mundane business of getting home, the road winds halfway round the hill and a flight of concrete stairs goes straight up between the houses.
+It's a odd place to build a city.
 
 <!-- Photo: The Roman theatre and the houses climbing behind it. -->
 
 Further south, at Petra, you walk for over a kilometre through the twists and turns of a narrow cleft in the sandstone. In the last few metres of the Siq, framed by two great walls of raw rock, you get your first glimpse of the Treasury.
 
-Another bloody Corinthian column.
-
 <!-- Photo: The first sliver of the Treasury through the Siq. -->
 
-The Nabataeans, wealthy from much the same trade that enriched Jerash, had a taste for the palace architecture of Hellenistic Alexandria. There's a lovely subtractive harmony to their version of it. The masons worked from the top down. They could put the finishing touches on a capital before they'd even started on the column underneath it.
+The Nabataeans, wealthy from the same trade that enriched Jerash, had a taste for the palace architecture of Hellenistic Alexandria. However they worked masterfully in the art of subtaction - their masons worked on the living sandstone from the top down. They could put the finishing touches on a capital before they'd even started on the column underneath it.
 
-The Romans eventually got hold of Petra too. Down on the valley floor they narrowed the existing main street to make room for covered footpaths and added 72 columns on either side.
-
-Of course they did.
+The colour of this rock give so much more to look at than a standard, polygon block of sandstone ever would.
 
 <!-- Photo: Pull back to show how much cliff surrounds the carved façade. -->
 
-Looking back through my photographs, I'm struck by how much work has gone into deciding what survives a couple of thousand years. Somebody had to find the bits of Hadrian's Arch and put them back together again. I wonder what the chap with the saw would have made of all that good stone being put back exactly where it came from.
+Looking back through my photographs of all these place, I'm struck by how much work has gone into deciding what survives a couple of thousand years - the difference between a restored arch and a pile of ruins. Somebody had to find the bits of Hadrian's Arch in the sand, piece them back together, and polish them up.
 
-It's him and his opposite number in Petra I keep thinking about.
-
-One looked at a cliff in Petra and saw a column. The other looked at a column in Jerash and saw a stack of perfectly good slabs.
-
-We know exactly when Hadrian came to visit. I'd quite like to know the names of the two blokes who went to work.
+Here in Petra we don't have that issue, there's no pile of ruin to look at - just details that have been slowly rounded and blurred by the aeons.
 
 ## Gallery
 
