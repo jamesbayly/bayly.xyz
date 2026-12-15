@@ -1,5 +1,6 @@
 ---
 title: "Jordan - Hospitality in the Extremes"
+cover: ""
 date: 2026-12-15
 description: "Coffee in Wadi Rum, eleven golden cups in Petra and an invitation I wasn't expecting."
 toc: false
@@ -13,17 +14,17 @@ In the [Pamirs](/blog/pamir-lost-capatalism) I'd spent hours fantasising about a
 
 <!-- Photo: The scale of Wadi Rum in the midday sun. -->
 
-There's an old [Bedouin custom](https://ourjordan.com/en/stories/bedouin-hospitality-code/) that a stranger arriving at your tent is entitled to food, shelter and your protection for three days before you get around to asking his name or what the hell he's doing there. Three days and a third, by some accounts.
+There's an old Bedouin custom that a stranger arriving at your tent is entitled to food, shelter and your protection for three days before you get around to asking his name or what the hell he's doing there. Three days and a third, by some accounts.
 
 It's a fairly generous interval in which to work out whether you like somebody. In open desert, turning him away on the first afternoon could kill him.
 
-The Arabic word for generosity is *karam*. I've been thinking about how much of what we call hospitality might have started out as a fairly practical arrangement between people who occasionally found themselves on the wrong side of a very long walk.
+The Arabic word for generosity is _karam_. I've been thinking about how much of what we call hospitality might have started out as a fairly practical arrangement between people who occasionally found themselves on the wrong side of a very long walk.
 
 <!-- Photo: A patch of shade, coffee or a stop with the guide. -->
 
 One of the tricks to photographing Wadi Rum is to make it look as though nobody has ever been there. This is considerably easier if you stand well back from the rocks.
 
-Get up close and the place is covered in graffiti. [Thousands of inscriptions](https://whc.unesco.org/en/list/1377/) scratched into the sandstone, some little more than a name, a father's name and a grandfather's name. Out in the wider Hisma desert, herders wrote about lost loves and dead friends. Somebody [signed a drawing of an ibex hunt](https://acorjordan.org/2015/03/10/the-wadi-hafir-petroglyph-survey-shedding-new-light-on-thamudic-inscriptions-by-glenn-corbett-s/).
+Get up close and the place is covered in graffiti. Thousands of inscriptions scratched into the sandstone, some little more than a name, a father's name and a grandfather's name. Out in the wider Hisma desert, herders wrote about lost loves and dead friends. Somebody signed a drawing of an ibex hunt.
 
 In [Jerash](/blog/jordan-imposed-v-carved), it took a triumphal arch 37 metres wide to record a visit from Hadrian. I rather like the economy of the bloke with the ibex.
 
@@ -31,7 +32,7 @@ In [Jerash](/blog/jordan-imposed-v-carved), it took a triumphal arch 37 metres w
 
 You can drive out of the desert in Jordan, descend to the lowest stretch of dry land on earth and find yourself looking across an enormous expanse of water, none of it fit to drink.
 
-The Nabataeans found a use for the Dead Sea. They [sold the asphalt](https://doi.org/10.2307/3209307).
+The Nabataeans found a use for the Dead Sea. They sold the asphalt.
 
 <!-- Photo: Salt along the edge of the Dead Sea. -->
 
@@ -47,17 +48,17 @@ Then you met Roman customs.
 
 <!-- Photo: Petra's valley floor, with the paths in and out of the city. -->
 
-Even the king of the Nabataeans sometimes took his turn serving guests. The Greek geographer [Strabo](https://www.philipharland.com/Blog/2024/09/arabians-and-nabateans-strabo-on-their-supposedly-uncivilized-sexual-and-burial-customs-early-first-century-ce/) records in his *Geography* that there was a strict limit on the drinking at royal functions. Eleven cups per person, each served in a different golden goblet.
+Even the king of the Nabataeans sometimes took his turn serving guests. The Greek geographer Strabo records in his _Geography_ that there was a strict limit on the drinking at royal functions. Eleven cups per person, each served in a different golden goblet.
 
 I'd have appreciated somebody explaining the upper limit on the coffee in Wadi Rum.
 
-The trouble with owning the best place to stop between two points is that somebody can always go round you. Ships sailing from India to the [Red Sea ports of Roman Egypt](https://www.ling.upenn.edu/~jason2/papers/bnikeppr.htm) could bypass Petra altogether. Further north, [Palmyra](https://www.metmuseum.org/essays/palmyra) grew rich on the caravan trade out of the Persian Gulf.
+The trouble with owning the best place to stop between two points is that somebody can always go round you. Ships sailing from India to the Red Sea ports of Roman Egypt could bypass Petra altogether. Further north, Palmyra grew rich on the caravan trade out of the Persian Gulf.
 
 It's tempting to credit the Romans with a particularly clever bit of bastardry. Why lay siege to a mountain stronghold when you can simply divert the traffic?
 
-Except the Romans also went to considerable trouble to improve the road. After the death of Rabbel II in AD 106, Rome annexed the Nabataean kingdom. Trajan's engineers built the [Via Nova Traiana](https://www.cambridge.org/core/journals/journal-of-roman-archaeology/article/quid-novum-ad-mensam-hodie-the-faunal-remains-from-a-roman-road-station-at-khirbet-essamra-jordan/83784864110A670A55BC33FBE6CA05E6), 430 kilometres from the provincial capital at Bostra in what's now Syria to the Red Sea at modern Aqaba.
+Except the Romans also went to considerable trouble to improve the road. After the death of Rabbel II in AD 106, Rome annexed the Nabataean kingdom. Trajan's engineers built the Via Nova Traiana, 430 kilometres from the provincial capital at Bostra in what's now Syria to the Red Sea at modern Aqaba.
 
-The Romans now owned the highway. [Petra carried on trading](https://www.britannica.com/place/Petra-ancient-city-Jordan). It lost its king a good deal faster than it lost its customers.
+The Romans now owned the highway. Petra carried on trading. It lost its king a good deal faster than it lost its customers.
 
 <!-- Photo: The climb to the Monastery, ideally with one of the tea stalls. -->
 
@@ -72,3 +73,9 @@ What I can't quite fit into my neat little economic theory of Jordanian hospital
 I live in Queenstown. We get the occasional tourist.
 
 How many of them would I invite to a family wedding?
+
+## Gallery
+
+https://media.bayly.xyz/Jordan
+
+<iframe src="https://media.bayly.xyz/frame/slideshow?key=VBQ9PZ&speed=3&transition=fade&autoStart=1&captions=0&navigation=0&playButton=0&randomize=0&transitionSpeed=2" width="800" height="600" frameborder="no" scrolling="no"></iframe>
