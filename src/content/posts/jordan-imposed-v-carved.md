@@ -16,7 +16,7 @@ Hadrian came and went. The city grew in the other direction.
 
 <!-- Photo: Hadrian's Arch, with space around it. -->
 
-There was a lot of money to be made in northern Jordan by being on the King's Highway to Rome. Egyptian grain, Yemeni frankincense, pearls from the Red Sea, and spices from India all travelled though here.
+There was a lot of money to be made in northern Jordan by being on the King's Highway to Rome. Egyptian grain, Yemeni frankincense, pearls from the Red Sea, and spices from India all travelled through here.
 
 I love the arrogance of the Romans. Here on the eastern fringes of their empire they'd taken a ruler to a Jordanian valley, driven an 800-metre avenue straight through it and lined the thing with hundreds of columns. When their straight street failed to line up cleanly with the Temple of Zeus, they simply built an enormous oval plaza to hide the mistake.
 
@@ -30,7 +30,7 @@ The machinery has long since disappeared. In one reconstruction a waterwheel tur
 
 In AD 749 a tectonic veto put an end to this side of Jerash. Parts of the city were rebuilt, but never on the old scale.
 
-Life moved to Amman, but I guess its always been there too.
+Life moved to Amman, but I guess it's always been there too.
 
 In 1974, road crews building the highway dug up a settlement dating back to the days before the humans made pottery. Dozens of lime-plaster human statues—some with two heads - their wide eyes outlined in bitumen. Amman can't even put in a motorway without digging up a 9,000-year-old neighbourhood.
 
@@ -38,7 +38,7 @@ In 1974, road crews building the highway dug up a settlement dating back to the 
 
 On the Citadel hill above downtown Amman stood Rabbath-Ammon, capital of the Ammonites. The Greeks called the city Philadelphia, a name the Romans kept. Like Rome, Amman likes to describe itself as a city of seven hills. Looking out over the capital today, you'd be forgiven for thinking whoever counted them could only count to seven.
 
-It's a odd place to build a city.
+It's an odd place to build a city.
 
 <!-- Photo: The Roman theatre and the houses climbing behind it. -->
 
@@ -46,15 +46,15 @@ Further south, at Petra, you walk for over a kilometre through the twists and tu
 
 <!-- Photo: The first sliver of the Treasury through the Siq. -->
 
-The Nabataeans, wealthy from the same trade that enriched Jerash, had a taste for the palace architecture of Hellenistic Alexandria. However they worked masterfully in the art of subtaction - their masons worked on the living sandstone from the top down. They could put the finishing touches on a capital before they'd even started on the column underneath it.
+The Nabataeans, wealthy from the same trade that enriched Jerash, had a taste for the palace architecture of Hellenistic Alexandria. However they worked masterfully in the art of subtraction - their masons worked on the living sandstone from the top down. They could put the finishing touches on a capital before they'd even started on the column underneath it.
 
-The colour of this rock give so much more to look at than a standard, polygon block of sandstone ever would.
+The colour of this rock gives so much more to look at than a standard, polygon block of sandstone ever would.
 
 <!-- Photo: Pull back to show how much cliff surrounds the carved façade. -->
 
-Looking back through my photographs of all these place, I'm struck by how much work has gone into deciding what survives a couple of thousand years - the difference between a restored arch and a pile of ruins. Somebody had to find the bits of Hadrian's Arch in the sand, piece them back together, and polish them up.
+Looking back through my photographs of all these places, I'm struck by how much work has gone into deciding what survives a couple of thousand years - the difference between a restored arch and a pile of ruins. Somebody had to find the bits of Hadrian's Arch in the sand, piece them back together, and polish them up.
 
-Here in Petra we don't have that issue, there's no pile of ruin to look at - just details that have been slowly rounded and blurred by the aeons.
+Here in Petra we don't have that issue, there's no pile of ruins to look at - just details that have been slowly rounded and blurred by the aeons.
 
 ## Gallery
 

@@ -16,7 +16,7 @@ In the [Pamirs](/blog/pamir-lost-capatalism) I'd spent hours fantasising about a
 
 There's an ancient Bedouin custom that a stranger arriving at your tent is entitled to food, shelter, and your protection for three days before you should even ask their name or what the hell they're doing there. It's a fairly generous interval in which to work out whether you like somebody, but here in open desert, turning them away on the first afternoon would kill them.
 
-The Arabic word for generosity is _karam_, and here i've been thinking about how much of what we call hospitality started out as a practical arrangement between people who occasionally found themselves on the wrong side of a very long walk.
+The Arabic word for generosity is _karam_, and here I've been thinking about how much of what we call hospitality started out as a practical arrangement between people who occasionally found themselves on the wrong side of a very long walk.
 
 <!-- Photo: A patch of shade, coffee or a stop with the guide. -->
 
