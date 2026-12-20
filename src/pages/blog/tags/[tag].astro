@@ -43,11 +43,11 @@ const container = "mx-auto w-[min(1180px,calc(100%-36px))] md:w-[min(1180px,calc
 >
   <div class="min-h-svh bg-white text-brand-ink">
     <header class="border-b border-brand-line bg-white">
-      <div class={`${container} flex h-[64px] items-center justify-between`}>
+      <div class={`${container} flex min-h-16 flex-wrap items-center justify-between gap-x-4`}>
         <a href="/" class="font-heading text-[1.1rem] font-extrabold tracking-[0.11em] no-underline">JAMES BAYLY</a>
-        <nav class="flex items-center gap-6">
-          <a href="/" class="text-sm font-semibold no-underline hover:text-brand-deep">Home</a>
-          <a href="/blog" class="text-sm font-semibold no-underline hover:text-brand-deep">Blog</a>
+        <nav aria-label="Primary" class="flex items-center gap-4 sm:gap-6">
+          <a href="/" class="inline-flex min-h-11 items-center text-sm font-semibold no-underline hover:text-brand-deep">Home</a>
+          <a href="/blog" class="inline-flex min-h-11 items-center text-sm font-semibold no-underline hover:text-brand-deep">Blog</a>
         </nav>
       </div>
     </header>
@@ -61,7 +61,7 @@ const container = "mx-auto w-[min(1180px,calc(100%-36px))] md:w-[min(1180px,calc
       </div>
     </section>
 
-    <main class={`${container} py-14 md:py-20`}>
+    <main id="content" tabindex="-1" class={`${container} py-14 md:py-20`}>
       <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {posts.map((post) => {
           const tags = getTags(post.data)

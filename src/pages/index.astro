@@ -126,23 +126,24 @@ const stats = [
 ---
 
 <Layout
+  contentId="top"
   description="James Bayly builds AI products, advises teams on AI opportunities and governance, and helps them prepare for security reviews, pen tests and ISO 27001 audits."
 >
   <div class="min-h-svh overflow-hidden bg-white text-brand-ink">
     <Header client:load />
 
-    <main id="top">
+    <main id="top" tabindex="-1">
       <!-- Hero -->
-      <section class="relative min-h-[720px] overflow-hidden bg-brand-aqua-soft pt-[118px] pb-16 md:min-h-[780px] md:pt-[152px] md:pb-20">
+      <section class="relative overflow-hidden bg-brand-aqua-soft pt-26 pb-12 lg:min-h-[780px] lg:pt-[152px] lg:pb-20">
         <div class="absolute -right-[4%] -bottom-1/4 aspect-square w-[53%] rounded-full border border-brand-deep/20"></div>
         <div class="absolute right-[6%] -bottom-[17%] aspect-square w-[37%] rounded-full border border-brand-deep/20"></div>
-        <div class={`${container} relative z-10 grid items-center gap-12 md:grid-cols-[1.1fr_.9fr] md:gap-15`}>
+        <div class={`${container} relative z-10 grid items-center gap-8 lg:grid-cols-[1.1fr_.9fr] lg:gap-15`}>
           <div class="max-w-[680px]">
             <p class="mb-6 flex items-center gap-2.5 text-[0.69rem] font-bold tracking-[0.13em] text-brand-deep uppercase">
               <span class="h-px w-6 bg-brand-deep"></span>
               AI product engineer, founder, & consultant
             </p>
-            <h1 class="mb-7 font-heading text-[clamp(2.9rem,8vw,5.7rem)] leading-[0.96] font-medium tracking-[-0.072em] text-brand-ink">
+            <h1 class="mb-7 font-heading text-[clamp(2.3rem,8vw,5.7rem)] leading-[0.96] font-medium tracking-[-0.072em] text-brand-ink">
               Turn complex AI ideas into{" "}
               <em class="font-serif font-normal text-brand-deep">working</em>{" "}
               products.
