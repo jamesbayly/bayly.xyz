@@ -102,7 +102,7 @@ const structuredData = publishedAt ? {
           if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
           function onReady() {
-            const sections = Array.from(document.querySelectorAll('main section'));
+            const sections = Array.from(document.querySelectorAll('main:not([data-custom-motion]) section'));
             if (!sections.length) return;
 
             sections.forEach((section) => {
