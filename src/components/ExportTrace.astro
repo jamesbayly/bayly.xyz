@@ -1,0 +1,91 @@
+---
+const scenarios = [
+  {
+    label: "Still queued",
+    events: [
+      ["09:00", "Export requested"],
+      ["09:02", "Access revoked"],
+      ["09:05", "Worker denies job"],
+    ],
+    outcome: "No file created. The worker checks current permissions, even on a retry.",
+  },
+  {
+    label: "File ready",
+    events: [
+      ["09:01", "Export generated"],
+      ["09:02", "Access revoked"],
+      ["09:05", "Download denied"],
+    ],
+    outcome: "The file exists, but the download endpoint checks access again before sending it.",
+  },
+]
+---
+
+<fieldset class="my-8 min-w-0 rounded-2xl bg-brand-ink p-5 text-white sm:p-8">
+  <legend class="sr-only">Export status when access is revoked</legend>
+  <div class="flex flex-wrap items-center justify-between gap-4">
+    <span class="text-sm font-medium text-brand-aqua">At the moment access is revoked</span>
+    <div class="flex rounded-full bg-black/25 p-1">
+      {scenarios.map(({ label }, i) => (
+        <label class="cursor-pointer">
+          <input type="radio" class="sr-only" name="export-status" checked={i === 0} />
+          <span class="block rounded-full px-4 py-2 text-sm font-medium">{label}</span>
+        </label>
+      ))}
+    </div>
+  </div>
+  <div aria-live="polite" aria-atomic="true">
+    {scenarios.map(({ events, outcome }) => (
+      <div class="scenario">
+        <ol class="my-7 grid gap-5 sm:grid-cols-3 sm:gap-0">
+          {events.map(([time, event]) => (
+            <li class="relative flex items-center gap-3 pl-6 text-sm sm:block sm:pl-0 sm:pt-6">
+              <time class="block font-sans tabular-nums font-medium text-brand-aqua sm:mb-1">{time}</time>
+              {event}
+            </li>
+          ))}
+        </ol>
+        <p class="border-t border-white/20 pt-4 text-sm leading-relaxed text-white/85">{outcome}</p>
+      </div>
+    ))}
+  </div>
+</fieldset>
+
+<style>
+  input:checked + span { background: var(--color-brand-aqua); color: var(--color-brand-ink); }
+  input:focus-visible + span { outline: 2px solid white; outline-offset: 3px; }
+  fieldset:has(label:first-child input:checked) .scenario:last-child,
+  fieldset:has(label:last-child input:checked) .scenario:first-child { display: none; }
+  li::before, li:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    top: 10px;
+    left: 5px;
+    background: var(--color-brand-aqua);
+  }
+  li::before {
+    z-index: 1;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    transform: translate(-50%,-50%);
+  }
+  li:nth-child(2)::before { background: var(--color-brand-coral); box-shadow: 0 0 0 5px #e9755026; }
+  li:not(:last-child)::after {
+    width: 1px;
+    height: calc(100% + 1.25rem);
+    opacity: .5;
+    transform-origin: top left;
+  }
+  @media (min-width: 40rem) {
+    li:not(:last-child)::after { width: 100%; height: 1px; }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    li::after { animation: connect .32s ease-out backwards; }
+    li:nth-child(2)::after { animation-delay: .32s; }
+    .scenario p { animation: resolve .32s .35s ease-out backwards; }
+    span { transition: background-color .2s, color .2s; }
+  }
+  @keyframes connect { from { transform: scale(0); } }
+  @keyframes resolve { from { opacity: .4; transform: translateY(4px); } }
+</style>
